@@ -6,6 +6,14 @@ Personal portfolio website built with pure HTML5, CSS3, and JavaScript, presenti
 
 **Live site:** [https://briito-yuri.github.io/brito-yuri/](https://briito-yuri.github.io/brito-yuri/)
 
+## Preview
+
+![Portfolio home and career section in Quadros Web layout](docs/images/portfolio-desktop.png)
+*Home window and career timeline in the retro Quadros Web layout.*
+
+![Interactive technologies grid and education section](docs/images/portfolio-tech-flags.png)
+*Clickable technologies grid linked to projects, plus education and courses.*
+
 ## Why I built this
 
 Instead of picking a generic template or setting up a heavy framework for a static personal page, I wanted to build my portfolio (`Quadros Web`) from scratch with an aesthetic inspired by classic personal web pages.

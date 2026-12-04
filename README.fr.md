@@ -6,6 +6,14 @@ Portfolio personnel développé en HTML5, CSS3 et JavaScript natif, présentant 
 
 **Accès en ligne :** [https://briito-yuri.github.io/brito-yuri/](https://briito-yuri.github.io/brito-yuri/)
 
+## Aperçu
+
+![Page d'accueil et parcours du portfolio dans la mise en page Quadros Web](docs/images/portfolio-desktop.png)
+*Fenêtre d'accueil et parcours professionnel dans la mise en page rétro Quadros Web.*
+
+![Grille interactive des technologies et section formation](docs/images/portfolio-tech-flags.png)
+*Grille cliquable de technologies liée aux projets, plus la formation et les cours.*
+
 ## Pourquoi j'ai créé ce projet
 
 Plutôt que d'utiliser un modèle générique ou un framework lourd pour une page personnelle statique, j'ai voulu concevoir mon portfolio (`Quadros Web`) de zéro en m'inspirant de l'esthétique des pages personnelles classiques du web d'origine.

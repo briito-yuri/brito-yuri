@@ -6,6 +6,14 @@ Persönliches Portfolio aus reinem HTML5, CSS3 und JavaScript mit meinem Werdega
 
 **Online aufrufen:** [https://briito-yuri.github.io/brito-yuri/](https://briito-yuri.github.io/brito-yuri/)
 
+## Vorschau
+
+![Startseite und Werdegang des Portfolios im Quadros-Web-Layout](docs/images/portfolio-desktop.png)
+*Startfenster und beruflicher Werdegang im Retro-Layout Quadros Web.*
+
+![Interaktives Technologie-Raster und Ausbildungsbereich](docs/images/portfolio-tech-flags.png)
+*Klickbares Technologie-Raster mit Projektverknüpfung sowie Ausbildung und Kurse.*
+
 ## Warum ich dieses Projekt gebaut habe
 
 Anstatt ein generisches Template zu nutzen oder ein schweres Framework für eine statische persönliche Seite aufzusetzen, wollte ich mein Portfolio (`Quadros Web`) von Grund auf selbst bauen — angelehnt an die Ästhetik klassischer persönlicher Webseiten.

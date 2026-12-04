@@ -6,6 +6,14 @@ Meu portfólio pessoal em HTML5, CSS3 e JavaScript puro, reunindo minha trajetó
 
 **Acesse online:** [https://briito-yuri.github.io/brito-yuri/](https://briito-yuri.github.io/brito-yuri/)
 
+## Prévia
+
+![Página inicial e seção de trajetória do portfólio no layout Quadros Web](docs/images/portfolio-desktop.png)
+*Janela principal e linha do tempo profissional no layout retrô Quadros Web.*
+
+![Grade interativa de tecnologias e seção de formação](docs/images/portfolio-tech-flags.png)
+*Grade clicável de tecnologias ligada aos projetos, além de formação e cursos.*
+
 ## Por que eu fiz este projeto
 
 Em vez de usar um template genérico ou montar um framework pesado para uma página pessoal estática, quis construir o meu portfólio (`Quadros Web`) do zero, inspirado na estética de páginas pessoais clássicas da web antiga.
