@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Yuri Henrique — Desenvolvedor back-end na Acelera Hub e estudante de Sistemas de Informação no Cesmac. Projetos em Java, APIs REST, Swift e visualização de dados.">
+  <meta name="theme-color" content="#142b5b">
+  <meta property="og:title" content="Yuri Henrique · Desenvolvimento back-end">
+  <meta property="og:description" content="Desenvolvedor back-end na Acelera Hub e estudante de Sistemas de Informação no Cesmac. Transformo regras operacionais e rotinas reais em sistemas claros e confiáveis.">
+  <meta property="og:type" content="website">
+  <title>Yuri Henrique — Página pessoal</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=924">
+  <script src="i18n.js?v=924" defer></script>
+  <script src="app.js?v=924" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <div class="browser-shell">
+    <!-- Barra de Título da Janela -->
+    <header class="win-titlebar" aria-label="Barra da janela">
+      <a class="win-brand" href="#inicio">
+        <img src="logo-yh-escura.svg" alt="" width="24" height="24" aria-hidden="true">
+        <span>Yuri Henrique — Página pessoal</span>
+      </a>
+      <div class="win-controls" aria-hidden="true">
+        <span class="win-ctrl">−</span>
+        <span class="win-ctrl">×</span>
+      </div>
+    </header>
+
+    <!-- Barra de Endereço Interativa -->
+    <div class="win-addressbar" role="region" aria-label="Navegação de endereço">
+      <div class="addr-buttons">
+        <button type="button" class="addr-btn" id="btn-prev" title="Seção anterior" aria-label="Seção anterior">◀</button>
+        <button type="button" class="addr-btn" id="btn-next" title="Próxima seção" aria-label="Próxima seção">▶</button>
+        <button type="button" class="addr-btn" id="btn-top" title="Voltar ao topo" aria-label="Voltar ao topo">↻</button>
+      </div>
+      <span class="addr-label" id="addr-label">Endereço</span>
+      <div class="addr-field" aria-labelledby="addr-label">
+        <span id="addr-path">yuri / portfólio</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Idioma · Language · Sprache">
+        <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true" title="Português">PT</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English">EN</button>
+        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false" title="Deutsch">DE</button>
+      </div>
+    </div>
+
+    <!-- Área Principal (Canvas Quadros Web) -->
+    <main id="conteudo" class="win-canvas">
+
+      <!-- 1. INÍCIO -->
+      <section class="card" id="inicio" data-route="yuri / portfólio" aria-labelledby="hero-nome">
+        <div class="card-bar">
+          <span class="card-bar-title">início</span>
+          <span class="card-bar-tag">QUADROS WEB</span>
+        </div>
+        <div class="card-body">
+          <nav class="site-nav" aria-label="Navegação principal">
+            <a href="#sobre">Sobre</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#formacao">Formação</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+          </nav>
+
+          <div class="hero-grid">
+            <div class="hero-main">
+              <div class="hero-lockup">
+                <img class="hero-logo" src="logo-yh.svg" alt="Sinete Octogonal Caligráfico YH" width="72" height="72">
+                <h1 id="hero-nome">Yuri Henrique</h1>
+              </div>
+              <p class="hero-sub">
+                Desenvolvedor back-end na Acelera Hub e estudante de Sistemas de Informação no Cesmac. Transformo regras operacionais e rotinas reais em sistemas claros e confiáveis.
+              </p>
+            </div>
+
+            <aside class="focus-box" aria-label="No que trabalho">
+              <h2 class="focus-title">No que trabalho</h2>
+              <p class="focus-body">
+                Java, APIs REST e regras de negócio.<br>
+                SQL, HTML/CSS e análise de dados.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. SOBRE MIM & TRAJETÓRIA -->
+      <section class="card" id="sobre" data-route="yuri / portfólio / sobre-mim" aria-labelledby="sobre-titulo">
+        <div class="card-bar">
+          <span class="card-bar-title">sobre mim</span>
+        </div>
+        <div class="card-body about-grid">
+          <div class="about-text">
+            <h2 id="sobre-titulo">Da análise ao back-end</h2>
+            <p>
+              Comecei no suporte de TI no SESI. Na Fagundes, analisei dados do Fast2mine em Excel e Power BI para acompanhar produtividade da frota, ciclos de transporte e disponibilidade de equipamentos. No Grupo VTF, acompanhei rotas, custos e prazos para localizar gargalos e apoiar decisões.
+            </p>
+            <p>
+              Hoje levo essa vivência operacional para o desenvolvimento back-end na Acelera Hub. Gosto de começar cada projeto por um fluxo concreto: validar um lote inteiro antes de mover a primeira carga ou transformar uma planilha repetitiva em uma consulta simples no navegador.
+            </p>
+            <p>
+              Fora do código, participo de ações de inclusão digital para turmas da EJA e jovens aprendizes e de mutirões de limpeza de praias com o Corais de Alagoas. Ensinar tecnologia me ajuda a construir soluções mais claras para quem usa.
+            </p>
+          </div>
+
+          <div class="trajectory" aria-labelledby="trajetoria-titulo">
+            <div class="trajectory-head">
+              <h3 id="trajetoria-titulo">Trajetória</h3>
+              <span class="trajectory-hint">Clique para abrir detalhes →</span>
+            </div>
+
+            <ol class="trajectory-list">
+              <li class="trajectory-item">
+                <div class="trajectory-row-top">
+                  <strong class="trajectory-org">Acelera Hub</strong>
+                  <button type="button" class="btn-mini tactile" data-modal="acelera" aria-haspopup="dialog">Ver mais ↗</button>
+                </div>
+                <p class="trajectory-meta">Desenvolvedor back-end · desde nov. 2026 · Em andamento</p>
+                <p class="trajectory-desc">Atuação remota em back-end com foco em APIs, serviços e regras de negócio.</p>
+              </li>
+
+              <li class="trajectory-item">
+                <div class="trajectory-row-top">
+                  <strong class="trajectory-org">Grupo VTF</strong>
+                  <button type="button" class="btn-mini tactile" data-modal="vtf" aria-haspopup="dialog">Ver mais ↗</button>
+                </div>
+                <p class="trajectory-meta">Analista de logística · dez. 2024 – mai. 2025 · 6 meses</p>
+                <p class="trajectory-desc">Planejamento de cargas, rotas, custos e indicadores em Excel e Power BI.</p>
+              </li>
+
+              <li class="trajectory-item">
+                <div class="trajectory-row-top">
+                  <strong class="trajectory-org">Fagundes</strong>
+                  <button type="button" class="btn-mini tactile" data-modal="fagundes" aria-haspopup="dialog">Ver mais ↗</button>
+                </div>
+                <p class="trajectory-meta">Técnico de despacho · nov. 2020 – mar. 2024 · 3 anos e 5 meses</p>
+                <p class="trajectory-desc">Análise operacional do Fast2mine: frota, ciclos e disponibilidade.</p>
+              </li>
+
+              <li class="trajectory-item">
+                <div class="trajectory-row-top">
+                  <strong class="trajectory-org">SESI</strong>
+                  <button type="button" class="btn-mini tactile" data-modal="sesi" aria-haspopup="dialog">Ver mais ↗</button>
+                </div>
+                <p class="trajectory-meta">Estagiário em TI · mar. 2018 – mar. 2019 · 1 ano</p>
+                <p class="trajectory-desc">Suporte técnico a usuários e manutenção da infraestrutura local.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. TECNOLOGIAS (GRADE 4x2 · ANIMAÇÕES 1.4) -->
+      <section class="card" id="tecnologias" data-route="yuri / portfólio / tecnologias" aria-labelledby="tech-titulo">
+        <div class="card-bar">
+          <span class="card-bar-title">tecnologias</span>
+        </div>
+        <div class="card-body">
+          <div class="section-head-row">
+            <div>
+              <h2 id="tech-titulo">Uso e estudo</h2>
+              <p class="section-sub-hint">Clique nas tecnologias com selo <strong>Ver projetos ↗</strong> para ver onde eu aplico cada uma.</p>
+            </div>
+            <button type="button" class="olive-pill-btn tactile" id="toggle-anim" aria-pressed="false" title="Alternar animações 60fps dos ícones e bandeiras">
+              ★ Animações 60fps · Pausar
+            </button>
+          </div>
+
+          <ul class="tech-grid">
+            <!-- Java (clicável) -->
+            <li class="tech-item">
+              <button type="button" class="tech-card tech-clickable tactile" data-tech="java" aria-haspopup="dialog">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="java" viewBox="0 0 40 40" width="40" height="40">
+                    <g class="j-steam-1"><path d="M13 13 C11 9.5 15 7 13 3.5" fill="none" stroke="#d77a2a" stroke-width="2" stroke-linecap="round"/></g>
+                    <g class="j-steam-2"><path d="M18.5 13 C16.5 9.5 20.5 7 18.5 3.5" fill="none" stroke="#b63e2d" stroke-width="2" stroke-linecap="round"/></g>
+                    <g class="j-steam-3"><path d="M23 12.5 C21.5 9.5 24.5 7.5 23 4.5" fill="none" stroke="#e5be57" stroke-width="1.6" stroke-linecap="round"/></g>
+                    <path d="M8.5 16 H25.5 V24.5 C25.5 28.5 22 31 17 31 C12 31 8.5 28.5 8.5 24.5 Z" fill="#8c4a1c" stroke="#142b5b" stroke-width="1.6"/>
+                    <ellipse class="j-crema" cx="17" cy="16.2" rx="8.2" ry="1.8" fill="#c77a3a" stroke="#142b5b" stroke-width="1.2"/>
+                    <path d="M25.5 18.5 H29 C31.2 18.5 32.5 20 32.5 22 C32.5 24 31.2 25.5 29 25.5 H25.5" fill="none" stroke="#142b5b" stroke-width="1.8"/>
+                    <rect x="6" y="33" width="23" height="2.8" rx="1.4" fill="#142b5b"/>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>Java</strong>
+                  <span>Uso em projetos</span>
+                  <span class="tech-cue">Ver projetos ↗</span>
+                </div>
+              </button>
+            </li>
+
+            <!-- SQL (clicável) -->
+            <li class="tech-item">
+              <button type="button" class="tech-card tech-clickable tactile" data-tech="sql" aria-haspopup="dialog">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="sql" viewBox="0 0 40 40" width="40" height="40">
+                    <g class="sql-l3">
+                      <path d="M9 24 V29.5 C9 32 13.9 34 20 34 C26.1 34 31 32 31 29.5 V24" fill="#1d70b8" stroke="#142b5b" stroke-width="1.5"/>
+                    </g>
+                    <g class="sql-l2">
+                      <path d="M9 17.5 V23 C9 25.5 13.9 27.5 20 27.5 C26.1 27.5 31 25.5 31 23 V17.5" fill="#3a8bd1" stroke="#142b5b" stroke-width="1.5"/>
+                    </g>
+                    <g class="sql-l1">
+                      <path d="M9 11 V16.5 C9 19 13.9 21 20 21 C26.1 21 31 19 31 16.5 V11" fill="#5aa5e5" stroke="#142b5b" stroke-width="1.5"/>
+                      <ellipse cx="20" cy="11" rx="11" ry="4" fill="#9bd0f7" stroke="#142b5b" stroke-width="1.5"/>
+                    </g>
+                    <circle class="sql-led" cx="27" cy="29.5" r="1.6" fill="#dce4ab"/>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>SQL</strong>
+                  <span>Uso e estudo</span>
+                  <span class="tech-cue">Ver projetos ↗</span>
+                </div>
+              </button>
+            </li>
+
+            <!-- Git (clicável) -->
+            <li class="tech-item">
+              <button type="button" class="tech-card tech-clickable tactile" data-tech="git" aria-haspopup="dialog">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="git" viewBox="0 0 40 40" width="40" height="40">
+                    <rect x="8" y="8" width="24" height="24" rx="3.5" transform="rotate(45 20 20)" fill="#f6e0d9" stroke="#b63e2d" stroke-width="1.8"/>
+                    <line x1="16.5" y1="12.5" x2="16.5" y2="27.5" stroke="#b63e2d" stroke-width="2.1"/>
+                    <path d="M16.5 16.5 L24.5 21.5" stroke="#b63e2d" stroke-width="2.1"/>
+                    <circle cx="16.5" cy="12.5" r="2.6" fill="#b63e2d"/>
+                    <circle cx="24.5" cy="21.5" r="2.6" fill="#d77a2a"/>
+                    <circle cx="16.5" cy="27.5" r="2.6" fill="#142b5b"/>
+                    <circle class="git-packet" cx="16.5" cy="12.5" r="2.4" fill="#fff9e7" stroke="#b63e2d" stroke-width="1.3"/>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>Git</strong>
+                  <span>Uso em projetos</span>
+                  <span class="tech-cue">Ver projetos ↗</span>
+                </div>
+              </button>
+            </li>
+
+            <!-- HTML (clicável) -->
+            <li class="tech-item">
+              <button type="button" class="tech-card tech-clickable tactile" data-tech="html" aria-haspopup="dialog">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="html" viewBox="0 0 40 40" width="40" height="40">
+                    <rect x="4" y="7" width="32" height="26" rx="3" fill="#f7e8dc" stroke="#c1442c" stroke-width="1.6"/>
+                    <path class="html-l" d="M14 14.5 L9 20 L14 25.5" fill="none" stroke="#c1442c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path class="html-r" d="M26 14.5 L31 20 L26 25.5" fill="none" stroke="#c1442c" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <line class="html-s" x1="22.5" y1="13" x2="17.5" y2="27" stroke="#142b5b" stroke-width="2.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>HTML</strong>
+                  <span>Uso em projetos</span>
+                  <span class="tech-cue">Ver projetos ↗</span>
+                </div>
+              </button>
+            </li>
+
+            <!-- CSS (clicável) -->
+            <li class="tech-item">
+              <button type="button" class="tech-card tech-clickable tactile" data-tech="css" aria-haspopup="dialog">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="css" viewBox="0 0 40 40" width="40" height="40">
+                    <rect x="4" y="7" width="32" height="26" rx="3" fill="#e1edf8" stroke="#1d70b8" stroke-width="1.6"/>
+                    <g class="css-v1"><line x1="16.5" y1="11.5" x2="14.5" y2="28.5" stroke="#1d70b8" stroke-width="2.3" stroke-linecap="round"/></g>
+                    <g class="css-v2"><line x1="25.5" y1="11.5" x2="23.5" y2="28.5" stroke="#1d70b8" stroke-width="2.3" stroke-linecap="round"/></g>
+                    <g class="css-h1"><line x1="10" y1="17" x2="30" y2="17" stroke="#142b5b" stroke-width="2.1" stroke-linecap="round"/></g>
+                    <g class="css-h2"><line x1="10" y1="23.5" x2="30" y2="23.5" stroke="#142b5b" stroke-width="2.1" stroke-linecap="round"/></g>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>CSS</strong>
+                  <span>Uso em projetos</span>
+                  <span class="tech-cue">Ver projetos ↗</span>
+                </div>
+              </button>
+            </li>
+
+            <!-- Spring Boot (Em estudo — não clicável) -->
+            <li class="tech-item">
+              <div class="tech-card tech-study">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="spring" viewBox="0 0 40 40" width="40" height="40">
+                    <g class="spring-leaf">
+                      <path d="M9 30 C9 15.5 18 8 32 8 C32 22 24.5 31 12.5 31 C11 31 9.8 30.6 9 30 Z" fill="#dce4ab" stroke="#3b8744" stroke-width="1.8" stroke-linejoin="round"/>
+                      <path d="M10 30 C16.5 23.5 22 18 29 12" fill="none" stroke="#3b8744" stroke-width="1.8" stroke-linecap="round"/>
+                    </g>
+                    <circle class="spring-dew" cx="27" cy="14" r="1.8" fill="#5aa84f"/>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>Spring Boot</strong>
+                  <span>Em estudo</span>
+                  <span class="tech-study-tag">Em trilha</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Docker (Em estudo — não clicável) -->
+            <li class="tech-item">
+              <div class="tech-card tech-study">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="docker" viewBox="0 0 40 40" width="40" height="40">
+                    <defs>
+                      <clipPath id="docker-wave-clip"><rect x="3" y="26" width="34" height="10"/></clipPath>
+                    </defs>
+                    <g class="docker-ship">
+                      <rect x="11" y="14" width="4.5" height="4.2" fill="#1d70b8" stroke="#142b5b" stroke-width="0.9"/>
+                      <rect x="16.5" y="14" width="4.5" height="4.2" fill="#3a8bd1" stroke="#142b5b" stroke-width="0.9"/>
+                      <rect x="22" y="14" width="4.5" height="4.2" fill="#1d70b8" stroke="#142b5b" stroke-width="0.9"/>
+                      <rect x="16.5" y="9" width="4.5" height="4.2" fill="#6ab5f0" stroke="#142b5b" stroke-width="0.9"/>
+                      <path d="M6.5 19.5 H28.5 C30.5 17.2 32.8 16.8 34.5 18 C33.8 23 29.5 28 19.5 28 C10.8 28 6.5 24.2 6.5 19.5 Z" fill="#1d70b8" stroke="#142b5b" stroke-width="1.4"/>
+                      <circle cx="26.5" cy="22.5" r="1.3" fill="#fff9e7"/>
+                    </g>
+                    <g clip-path="url(#docker-wave-clip)">
+                      <path class="docker-wave" d="M-12 31.5 Q-6 29 0 31.5 T12 31.5 T24 31.5 T36 31.5 T48 31.5 T60 31.5" fill="none" stroke="#1d70b8" stroke-width="1.8" stroke-linecap="round"/>
+                    </g>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>Docker</strong>
+                  <span>Em estudo</span>
+                  <span class="tech-study-tag">Em trilha</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- IA (clicável — Claude, Codex, Antigravity) -->
+            <li class="tech-item">
+              <button type="button" class="tech-card tech-clickable tactile" data-tech="ia" aria-haspopup="dialog">
+                <div class="tech-icon" aria-hidden="true">
+                  <svg class="svg-tech" data-anim-tech="ia" viewBox="0 0 40 40" width="40" height="40">
+                    <g class="ia-pins" stroke="#142b5b" stroke-width="1.7" stroke-linecap="round">
+                      <line class="ia-pin" x1="14" y1="4" x2="14" y2="9"/><line class="ia-pin" x1="20" y1="4" x2="20" y2="9"/><line class="ia-pin" x1="26" y1="4" x2="26" y2="9"/>
+                      <line class="ia-pin" x1="31" y1="14" x2="36" y2="14"/><line class="ia-pin" x1="31" y1="20" x2="36" y2="20"/><line class="ia-pin" x1="31" y1="26" x2="36" y2="26"/>
+                      <line class="ia-pin" x1="26" y1="31" x2="26" y2="36"/><line class="ia-pin" x1="20" y1="31" x2="20" y2="36"/><line class="ia-pin" x1="14" y1="31" x2="14" y2="36"/>
+                      <line class="ia-pin" x1="4" y1="26" x2="9" y2="26"/><line class="ia-pin" x1="4" y1="20" x2="9" y2="20"/><line class="ia-pin" x1="4" y1="14" x2="9" y2="14"/>
+                    </g>
+                    <rect x="9.5" y="9.5" width="21" height="21" rx="3" fill="#e6eef7" stroke="#142b5b" stroke-width="1.6"/>
+                    <line x1="14.5" y1="14.5" x2="25.5" y2="25.5" stroke="#1d70b8" stroke-width="1.3"/>
+                    <line x1="25.5" y1="14.5" x2="14.5" y2="25.5" stroke="#1d70b8" stroke-width="1.3"/>
+                    <circle class="ia-ring" cx="20" cy="20" r="6" fill="none" stroke="#d77a2a" stroke-width="1.2" opacity="0.5"/>
+                    <circle class="ia-core" cx="20" cy="20" r="3.6" fill="#d77a2a" stroke="#142b5b" stroke-width="1.2"/>
+                    <circle cx="14.5" cy="14.5" r="1.7" fill="#142b5b"/>
+                    <circle cx="25.5" cy="14.5" r="1.7" fill="#142b5b"/>
+                    <circle cx="14.5" cy="25.5" r="1.7" fill="#142b5b"/>
+                    <circle cx="25.5" cy="25.5" r="1.7" fill="#142b5b"/>
+                  </svg>
+                </div>
+                <div class="tech-info">
+                  <strong>IA</strong>
+                  <span>Uso e estudo</span>
+                  <span class="tech-cue">Ver projetos ↗</span>
+                </div>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. FORMAÇÃO, CURSOS E IDIOMAS (GRADE 2x2 SIMÉTRICA + BANDEIRAS HASTEADAS) -->
+      <section class="card" id="formacao" data-route="yuri / portfólio / formacao" aria-labelledby="formacao-titulo">
+        <div class="card-bar">
+          <span class="card-bar-title">formação, cursos e idiomas</span>
+        </div>
+        <div class="card-body">
+          <div class="edu-columns-head" aria-hidden="true">
+            <h2 id="formacao-titulo">Formação</h2>
+            <h2>Cursos</h2>
+          </div>
+
+          <div class="edu-grid">
+            <!-- Row 1 Left: Cesmac -->
+            <article class="edu-subcard">
+              <span class="mobile-col-label">Formação</span>
+              <span class="olive-badge">BACHARELADO · EM ANDAMENTO</span>
+              <h3>Sistemas de Informação · Cesmac</h3>
+              <hr class="subcard-div">
+              <ul class="topic-list">
+                <li>
+                  <strong>Lógica e Programação</strong>
+                  <p>Laboratórios de programação, lógica matemática e estruturas de dados.</p>
+                </li>
+                <li>
+                  <strong>Dados e Arquitetura</strong>
+                  <p>Projeto de banco de dados relacional e organização de computadores.</p>
+                </li>
+                <li>
+                  <strong>Engenharia e Web</strong>
+                  <p>Programação Web, interação humano-computador e práticas extensionistas.</p>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Row 1 Right: Javanauta -->
+            <article class="edu-subcard">
+              <span class="mobile-col-label">Cursos</span>
+              <span class="olive-badge">ONLINE · EM ANDAMENTO</span>
+              <h3>Javanauta Academy · Back-end Java</h3>
+              <hr class="subcard-div">
+              <ul class="topic-list">
+                <li>
+                  <strong>Trilha do curso</strong>
+                  <p>Java, POO, exceções, HTTP/REST, PostgreSQL, Spring Boot, segurança e Docker.</p>
+                </li>
+                <li>
+                  <strong>Ferramentas e rotina</strong>
+                  <p>Ambiente de mercado com JDK, IntelliJ, Maven, Postman, Swagger e Git/GitHub.</p>
+                </li>
+                <li class="topic-olive">
+                  <strong>Estudos práticos</strong>
+                  <p>Modelagem de estoque, biblioteca e folha de pagamento no Diário de Estudos.</p>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Row 2 Left: Master D -->
+            <article class="edu-subcard">
+              <span class="olive-badge">FORMAÇÃO · 2024–25</span>
+              <h3>Master D · Full Stack</h3>
+              <hr class="subcard-div">
+              <ul class="topic-list">
+                <li>
+                  <strong>Base Web e Interface</strong>
+                  <p>Introdução a HTML5, CSS3, JavaScript e estruturação de páginas web.</p>
+                </li>
+                <li>
+                  <strong>Lógica, Dados e APIs</strong>
+                  <p>Contato com POO, bancos relacionais (SQL/MySQL) e integração de APIs.</p>
+                </li>
+                <li>
+                  <strong>Versionamento e Suporte</strong>
+                  <p>Controle de versão com Git, metodologias ágeis e noções de infraestrutura.</p>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Row 2 Right: DevMedia -->
+            <article class="edu-subcard">
+              <span class="olive-badge">CERTIFICADO · 2025</span>
+              <h3>DevMedia · Programação, HTML e CSS</h3>
+              <hr class="subcard-div">
+              <ul class="topic-list">
+                <li>
+                  <strong>Estrutura HTML</strong>
+                  <p>HTML semântico, tabelas, formulários, listas, links e organização de páginas.</p>
+                </li>
+                <li>
+                  <strong>Estilização CSS</strong>
+                  <p>Box Model, seletores, Flexbox, CSS Grid e responsividade com Media Queries.</p>
+                </li>
+                <li class="topic-olive">
+                  <strong>Estudos práticos</strong>
+                  <p>Páginas estáticas, layouts responsivos e protótipos versionados no GitHub.</p>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Faixa de Idiomas (Bandeiras Hasteadas + Barras Pulsantes) -->
+          <div class="lang-strip" aria-label="Idiomas">
+            <h3 class="lang-heading">Idiomas</h3>
+
+            <div class="lang-list">
+              <!-- Português (Bandeira em Tecido 60fps — Clicável!) -->
+              <button type="button" class="lang-item lang-item-btn is-active" data-lang="pt" aria-pressed="true" title="Mudar site para Português">
+                <div class="flag-stage" aria-hidden="true">
+                  <canvas class="cloth-flag" data-flag="BR" width="112" height="84"></canvas>
+                </div>
+                <div class="lang-meta">
+                  <strong>Português</strong>
+                  <span class="lang-level">Nativo</span>
+                  <div class="lang-bars lang-bars-done" aria-label="Nível nativo, 5 de 5">
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-solid"></span>
+                  </div>
+                  <span class="lang-switch-cue">✓ Idioma ativo</span>
+                </div>
+              </button>
+
+              <!-- Inglês (Bandeira em Tecido 60fps — Clicável!) -->
+              <button type="button" class="lang-item lang-item-btn" data-lang="en" aria-pressed="false" title="Switch site to English">
+                <div class="flag-stage" aria-hidden="true">
+                  <canvas class="cloth-flag" data-flag="UK" width="112" height="84"></canvas>
+                </div>
+                <div class="lang-meta">
+                  <strong>Inglês</strong>
+                  <span class="lang-level">B2 / aprendendo</span>
+                  <div class="lang-bars" aria-label="Nível B2, 3 concluídos e 4º em progresso">
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-solid"></span>
+                    <span class="bar bar-study"><span class="bar-fill"></span></span>
+                    <span class="bar bar-empty"></span>
+                  </div>
+                  <span class="lang-switch-cue">Switch to EN ↗</span>
+                </div>
+              </button>
+
+              <!-- Alemão (Bandeira em Tecido 60fps — Clicável!) -->
+              <button type="button" class="lang-item lang-item-btn" data-lang="de" aria-pressed="false" title="Seite auf Deutsch anzeigen">
+                <div class="flag-stage" aria-hidden="true">
+                  <canvas class="cloth-flag" data-flag="DE" width="112" height="84"></canvas>
+                </div>
+                <div class="lang-meta">
+                  <strong>Alemão</strong>
+                  <span class="lang-level">Pré-A1 / aprendendo</span>
+                  <div class="lang-bars" aria-label="Nível Pré-A1, 1º bloco em progresso">
+                    <span class="bar bar-study"><span class="bar-fill"></span></span>
+                    <span class="bar bar-empty"></span>
+                    <span class="bar bar-empty"></span>
+                    <span class="bar bar-empty"></span>
+                    <span class="bar bar-empty"></span>
+                  </div>
+                  <span class="lang-switch-cue">Auf DE ansehen ↗</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <hr class="section-div">
+          <p class="cert-line">Certificados DevMedia · Programação, HTML e CSS (2025) · Curso Java Nauta (em andamento)</p>
+        </div>
+      </section>
+
+      <!-- 5. PROJETOS -->
+      <div id="projetos" class="projects-stack" data-route="yuri / portfólio / projetos">
+        <!-- Projeto 01: PSC -->
+        <article class="card project-card" id="proj-psc-card" aria-labelledby="proj-psc">
+          <div class="card-bar">
+            <span class="card-bar-title">projetos / pátio portuário</span>
+            <span class="card-bar-tag">01/03</span>
+          </div>
+          <div class="card-body project-grid">
+            <div class="project-left">
+              <h2 id="proj-psc">PSC — Gestão de Pátio Portuário</h2>
+              <h3>Sobre o projeto</h3>
+              <p>Sistema em Java para gerenciar cargas em pátio portuário, estiva de navios, embarques em lote, transbordos e histórico completo de movimentações, acessível via API web e terminal.</p>
+              <h3>Por que o projeto foi feito</h3>
+              <p>Nasceu da vontade de levar a disciplina das operações reais de carga para o código: em um pátio, um erro de peso ou cadastro não pode deixar uma operação pela metade. Queria modelar regras rígidas com validação preventiva e rastreabilidade total.</p>
+              <div class="project-footer-left">
+                <ul class="chip-row" aria-label="Tecnologias do PSC">
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">☕</span>Java</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">⇄</span>HttpServer / REST</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">▦</span>OOXML</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">🔒</span>AES-GCM</li>
+                </ul>
+                <a class="btn-cta tactile" href="https://github.com/briito-yuri/psc-port-yard" target="_blank" rel="noopener noreferrer">Link do projeto ↗</a>
+              </div>
+            </div>
+
+            <div class="project-right">
+              <h3>Informações principais</h3>
+              <ul class="topic-list">
+                <li>
+                  <strong>Validação atômica de embarque</strong>
+                  <p>Em <code>POST /api/operacoes/embarcar-lote</code>, remove IDs duplicados, checa se cada carga está no pátio e trava o limite de 90% da capacidade antes de mover o primeiro item (200 ok, 400 inválido, 404 ausente, 422 acima do limite).</p>
+                </li>
+                <li>
+                  <strong>Domínio isolado da interface</strong>
+                  <p>O <code>HttpServer</code> nativo do JDK recebe os pedidos REST/JSON, enquanto o <code>GestorPatio</code> concentra todas as regras de negócio, reutilizadas sem duplicação no fluxo de terminal.</p>
+                </li>
+                <li>
+                  <strong>Histórico em planilha cifrada</strong>
+                  <p>O <code>MotorXlsx</code> gera a planilha OOXML com o registro das movimentações e grava o estado do pátio em arquivo criptografado com AES-GCM em disco.</p>
+                </li>
+              </ul>
+              <hr class="subcard-div">
+              <h3>Estudos práticos aplicados</h3>
+              <ul class="topic-list">
+                <li class="topic-olive">
+                  <p>Modelagem OO em Java puro, separação entre camada HTTP e regras de domínio, contratos REST com erros semânticos, geração de planilhas OOXML e criptografia AES-GCM.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 02: Ilha para macOS -->
+        <article class="card project-card" id="proj-ilha-card" aria-labelledby="proj-ilha">
+          <div class="card-bar">
+            <span class="card-bar-title">projetos / ilha para macOS</span>
+            <span class="card-bar-tag">02/03</span>
+          </div>
+          <div class="card-body project-grid">
+            <div class="project-left">
+              <h2 id="proj-ilha">Ilha para macOS</h2>
+              <h3>Sobre o projeto</h3>
+              <p>Aplicativo nativo para macOS que cria um painel recolhível no topo da tela, reunindo sessões ativas de agentes de IA e utilidades rápidas do sistema — arquivos do Finder, áudio, agenda e clima.</p>
+              <h3>Por que o projeto foi feito</h3>
+              <p>Trabalhar com agentes rodando em paralelo exigia trocar de janela o tempo todo só para conferir progresso ou arrastar um arquivo. Criei a Ilha para manter o contexto visível sem quebrar o ritmo de trabalho.</p>
+              <div class="project-footer-left">
+                <ul class="chip-row" aria-label="Tecnologias da Ilha">
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">❖</span>Swift</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">◫</span>SwiftUI</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">▢</span>AppKit</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">♫</span>Core Audio</li>
+                </ul>
+                <a class="btn-cta tactile" href="https://github.com/briito-yuri/dynamic--island-macbook" target="_blank" rel="noopener noreferrer">Link do projeto ↗</a>
+              </div>
+            </div>
+
+            <div class="project-right">
+              <h3>Informações principais</h3>
+              <ul class="topic-list">
+                <li>
+                  <strong>Encaixe inteligente no topo da tela</strong>
+                  <p>O painel inicia recolhido, integra-se ao recorte da câmera (notch) quando presente e fica centralizado na borda superior nos demais Macs.</p>
+                </li>
+                <li>
+                  <strong>Sessões de agentes em contexto</strong>
+                  <p>Lê dados locais do Codex e do Antigravity e organiza projeto, tarefa ativa, resumo de atividade e subagentes em uma única leitura rápida.</p>
+                </li>
+                <li>
+                  <strong>Ações nativas e permissões do sistema</strong>
+                  <p>Recebe arquivos arrastados do Finder para compartilhamento e integra controles de áudio via Core Audio, agenda e clima seguindo as permissões do macOS.</p>
+                </li>
+              </ul>
+              <hr class="subcard-div">
+              <h3>Estudos práticos aplicados</h3>
+              <ul class="topic-list">
+                <li class="topic-olive">
+                  <p>Integração de janelas nativas em AppKit com interface declarativa em SwiftUI, leitura de sessões locais, APIs do Core Audio e fluxos de arrastar-e-soltar no macOS.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projeto 03: Painel da Atenção Primária -->
+        <article class="card project-card" id="proj-painel-card" aria-labelledby="proj-painel">
+          <div class="card-bar">
+            <span class="card-bar-title">projetos / atenção primária</span>
+            <span class="card-bar-tag">03/03</span>
+          </div>
+          <div class="card-body project-grid">
+            <div class="project-left">
+              <h2 id="proj-painel">Painel da Atenção Primária</h2>
+              <h3>Sobre o projeto</h3>
+              <p>Dashboard web interativo para transformar planilhas oficiais de financiamento da Atenção Primária do Ministério da Saúde em indicadores claros e comparações diretas por município.</p>
+              <h3>Por que o projeto foi feito</h3>
+              <p>Meu chefe me pedia com frequência para tratar manualmente a planilha baixada do Ministério da Saúde e montar os números para apresentação. Desenvolvi o painel para automatizar esse trabalho repetitivo e evitar retrabalho.</p>
+              <div class="project-footer-left">
+                <ul class="chip-row" aria-label="Tecnologias do Painel">
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">&lt;&gt;</span>HTML</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">#</span>CSS</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">{}</span>JavaScript</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">▦</span>CSV / XLSX</li>
+                </ul>
+                <a class="btn-cta tactile" href="https://www.linkedin.com/in/yuri-h-santos/" target="_blank" rel="noopener noreferrer">Ver publicação ↗</a>
+              </div>
+            </div>
+
+            <div class="project-right">
+              <h3>Informações principais</h3>
+              <ul class="topic-list">
+                <li>
+                  <strong>Fluxo direto pelo arquivo oficial</strong>
+                  <p>A pessoa carrega o CSV ou XLSX original do Ministério da Saúde sem precisar limpar colunas, criar fórmulas ou estruturar um relatório do zero.</p>
+                </li>
+                <li>
+                  <strong>Processamento 100% no navegador</strong>
+                  <p>O JavaScript lê e trata os dados na própria máquina de quem acessa, sem exigir instalação de software nem envio da planilha para um servidor externo.</p>
+                </li>
+                <li>
+                  <strong>Indicadores prontos para apresentação</strong>
+                  <p>Consolida métricas de financiamento e destaca comparações por município em uma visualização imediata, pronta para consulta e tomada de decisão.</p>
+                </li>
+              </ul>
+              <hr class="subcard-div">
+              <h3>Estudos práticos aplicados</h3>
+              <ul class="topic-list">
+                <li class="topic-olive">
+                  <p>Leitura e interpretação de arquivos CSV e XLSX no cliente com JavaScript puro, agregação de indicadores públicos e desenho de fluxo simples para quem já opera planilhas.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- 6. CONTATO -->
+      <section class="card" id="contato" data-route="yuri / portfólio / contato" aria-labelledby="contato-titulo">
+        <div class="card-bar">
+          <span class="card-bar-title">contato</span>
+        </div>
+        <div class="card-body contact-row">
+          <div class="contact-main">
+            <h2 id="contato-titulo">Vamos conversar?</h2>
+            <p class="contact-sub">Para falar sobre projetos, desenvolvimento back-end ou novas oportunidades:</p>
+            <div class="contact-links">
+              <a class="btn-outline tactile" href="https://github.com/briito-yuri" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="btn-outline tactile" href="https://www.linkedin.com/in/yuri-h-santos/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a class="btn-outline tactile" href="mailto:yusakibr.profissional@gmail.com">E-mail ↗</a>
+            </div>
+          </div>
+          <img class="contact-seal" src="logo-yh.svg" alt="Sinete Octogonal Caligráfico YH" width="76" height="76">
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Barra de Status Inferior -->
+    <footer class="win-statusbar">
+      <span class="status-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        Pronto · 3 projetos publicados · Java · SQL · Git · HTML · CSS · IA
+      </span>
+      <span class="status-right">Quadros Web · Yuri Henrique</span>
+    </footer>
+  </div>
+
+  <!-- Modal Interativo da Trajetória (Padrão Modais · V9.21) -->
+  <dialog id="trajetoria-modal" class="retro-dialog" aria-labelledby="modal-org">
+    <div class="modal-window">
+      <div class="card-bar modal-bar">
+        <span class="card-bar-title" id="modal-bar-title">trajetória / acelera hub</span>
+        <button type="button" class="modal-x" data-close-modal aria-label="Fechar janela">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-header">
+          <h2 id="modal-org">Acelera Hub</h2>
+          <span class="olive-badge" id="modal-tag">ATUAL · REMOTO</span>
+        </div>
+        <p class="modal-role" id="modal-role"></p>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-sand">
+          <h3 id="modal-section-heading">O que eu faço no dia a dia</h3>
+          <ul class="topic-list" id="modal-items"></ul>
+        </div>
+
+        <div class="modal-olive">
+          <h4 id="modal-takeaway-title">Impacto no meu trabalho atual</h4>
+          <p id="modal-takeaway"></p>
+        </div>
+
+        <div class="modal-tools-block">
+          <h4>Tecnologias e ferramentas</h4>
+          <ul class="chip-row" id="modal-tools"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-outline tactile" data-close-modal>Fechar ×</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <!-- Modal Interativo de Tecnologias (Projetos & Uso Prático) -->
+  <dialog id="tech-modal" class="retro-dialog" aria-labelledby="tmodal-title">
+    <div class="modal-window">
+      <div class="card-bar modal-bar">
+        <span class="card-bar-title" id="tmodal-bar-title">tecnologias / java</span>
+        <button type="button" class="modal-x" data-close-tech-modal aria-label="Fechar janela">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-header">
+          <h2 id="tmodal-title">Java</h2>
+          <span class="olive-badge" id="tmodal-badge">USO EM PROJETOS</span>
+        </div>
+        <p class="modal-summary" id="tmodal-summary"></p>
+
+        <div class="modal-tools-block" id="tmodal-stack-wrap" hidden>
+          <h4 id="tmodal-stack-label">Ferramentas e ecossistema</h4>
+          <ul class="chip-row" id="tmodal-stack"></ul>
+        </div>
+
+        <div class="modal-sand">
+          <h3 id="tmodal-list-heading">Projetos e aplicações práticas</h3>
+          <ul class="tech-project-list" id="tmodal-projects"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-outline tactile" data-close-tech-modal>Fechar ×</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
