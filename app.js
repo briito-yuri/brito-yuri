@@ -445,7 +445,9 @@ function applyLanguage(lang, persist) {
     if (leftPs[0]) leftPs[0].textContent = pr.about;
     if (leftPs[1]) leftPs[1].textContent = pr.why;
     const cta = card.querySelector('.btn-cta');
-    if (cta) cta.textContent = i === 2 ? d.projectLabels.ctaPost : d.projectLabels.ctaRepo;
+    if (cta) cta.textContent = i === 2 ? d.projectLabels.ctaLive : d.projectLabels.ctaRepo;
+    const ctaSecondary = card.querySelector('.btn-cta-secondary');
+    if (ctaSecondary) ctaSecondary.textContent = d.projectLabels.ctaGitHub;
 
     const rightH3s = card.querySelectorAll('.project-right h3');
     if (rightH3s[0]) rightH3s[0].textContent = d.projectLabels.info;

@@ -1038,6 +1038,31 @@ h1, h2, h3 {
   background: var(--navy-hover);
 }
 
+.project-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  background: var(--chip-bg);
+  color: var(--navy);
+  border: 1.5px solid var(--navy);
+  border-radius: 2px;
+  box-shadow: 3px 3px 0 var(--shadow);
+  font: 700 14px/1 var(--sans);
+  text-decoration: none;
+}
+
+.btn-cta-secondary:hover {
+  background: #ffffff;
+}
+
 .project-right {
   background: var(--sand);
   border: 1px solid var(--sand-stroke);

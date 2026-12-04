@@ -12,9 +12,9 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=925">
-  <script src="i18n.js?v=924" defer></script>
-  <script src="app.js?v=924" defer></script>
+  <link rel="stylesheet" href="styles.css?v=927">
+  <script src="i18n.js?v=927" defer></script>
+  <script src="app.js?v=927" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -636,27 +636,30 @@
           </div>
         </article>
 
-        <!-- Projeto 03: Painel da Atenção Primária -->
+        <!-- Projeto 03: Dashboard APS RMS (Atenção Primária) -->
         <article class="card project-card" id="proj-painel-card" aria-labelledby="proj-painel">
           <div class="card-bar">
-            <span class="card-bar-title">projetos / atenção primária</span>
+            <span class="card-bar-title">projetos / dashboard aps rms</span>
             <span class="card-bar-tag">03/03</span>
           </div>
           <div class="card-body project-grid">
             <div class="project-left">
-              <h2 id="proj-painel">Painel da Atenção Primária</h2>
+              <h2 id="proj-painel">Dashboard APS RMS</h2>
               <h3>Sobre o projeto</h3>
-              <p>Dashboard web interativo para transformar planilhas oficiais de financiamento da Atenção Primária do Ministério da Saúde em indicadores claros e comparações diretas por município.</p>
+              <p>Dashboard web estático que transforma as planilhas oficiais de financiamento da Atenção Primária (e-Gestor APS) em um painel comparativo para os 102 municípios de Alagoas, cobrindo 31 competências (mai/2024 a nov/2026).</p>
               <h3>Por que o projeto foi feito</h3>
-              <p>Meu chefe me pedia com frequência para tratar manualmente a planilha baixada do Ministério da Saúde e montar os números para apresentação. Desenvolvi o painel para automatizar esse trabalho repetitivo e evitar retrabalho.</p>
+              <p>Os relatórios de pagamento do e-Gestor APS chegam em planilhas separadas por equipe e programa, exigindo cruzamento manual para acompanhar variações e montar apresentações. Criei o painel para unificar comparações mensais e gerar resumos prontos no navegador.</p>
               <div class="project-footer-left">
-                <ul class="chip-row" aria-label="Tecnologias do Painel">
+                <ul class="chip-row" aria-label="Tecnologias do Dashboard APS RMS">
                   <li class="chip"><span class="chip-ico" aria-hidden="true">&lt;&gt;</span>HTML</li>
                   <li class="chip"><span class="chip-ico" aria-hidden="true">#</span>CSS</li>
                   <li class="chip"><span class="chip-ico" aria-hidden="true">{}</span>JavaScript</li>
-                  <li class="chip"><span class="chip-ico" aria-hidden="true">▦</span>CSV / XLSX</li>
+                  <li class="chip"><span class="chip-ico" aria-hidden="true">▦</span>XLSX / PDF A4</li>
                 </ul>
-                <a class="btn-cta tactile" href="https://www.linkedin.com/in/yuri-h-santos/" target="_blank" rel="noopener noreferrer">Ver publicação ↗</a>
+                <div class="project-cta-row">
+                  <a class="btn-cta tactile" href="https://briito-yuri.github.io/DashBoardRms-JS/" target="_blank" rel="noopener noreferrer">Abrir dashboard ↗</a>
+                  <a class="btn-cta-secondary tactile" href="https://github.com/briito-yuri/DashBoardRms-JS" target="_blank" rel="noopener noreferrer">Repositório GitHub ↗</a>
+                </div>
               </div>
             </div>
 
@@ -664,23 +667,23 @@
               <h3>Informações principais</h3>
               <ul class="topic-list">
                 <li>
-                  <strong>Fluxo direto pelo arquivo oficial</strong>
-                  <p>A pessoa carrega o CSV ou XLSX original do Ministério da Saúde sem precisar limpar colunas, criar fórmulas ou estruturar um relatório do zero.</p>
+                  <strong>Comparação mensal e mesmo mês entre anos</strong>
+                  <p>Filtra por município, equipe ou programa e competência, exibindo variação acumulada no período selecionado, comparativo do mesmo mês em anos diferentes e acesso aos campos originais da planilha.</p>
                 </li>
                 <li>
-                  <strong>Processamento 100% no navegador</strong>
-                  <p>O JavaScript lê e trata os dados na própria máquina de quem acessa, sem exigir instalação de software nem envio da planilha para um servidor externo.</p>
+                  <strong>Exportação em Excel e PDF A4 no navegador</strong>
+                  <p>Execução 100% estática em HTML, CSS e JavaScript puro, usando SheetJS para leitura/exportação de planilhas e jsPDF + AutoTable para gerar relatórios A4 multipágina prontos para impressão.</p>
                 </li>
                 <li>
-                  <strong>Indicadores prontos para apresentação</strong>
-                  <p>Consolida métricas de financiamento e destaca comparações por município em uma visualização imediata, pronta para consulta e tomada de decisão.</p>
+                  <strong>Base oficial atualizada via GitHub Actions</strong>
+                  <p>Pipeline automatizado normaliza as planilhas oficiais de 31 competências dos 102 municípios de Alagoas e publica o site estático direto no GitHub Pages a cada envio na branch principal.</p>
                 </li>
               </ul>
               <hr class="subcard-div">
               <h3>Estudos práticos aplicados</h3>
               <ul class="topic-list">
                 <li class="topic-olive">
-                  <p>Leitura e interpretação de arquivos CSV e XLSX no cliente com JavaScript puro, agregação de indicadores públicos e desenho de fluxo simples para quem já opera planilhas.</p>
+                  <p>Normalização de planilhas XLSX com Node.js e SheetJS, geração de PDF A4 multipágina no cliente com jsPDF, gráficos comparativos interativos e deploy automatizado no GitHub Pages via GitHub Actions.</p>
                 </li>
               </ul>
             </div>
