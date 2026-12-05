@@ -668,6 +668,51 @@ h1, h2, h3 {
   color: var(--navy);
 }
 
+.edu-col-right-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.edu-hint {
+  font: 700 10.5px/1.2 var(--mono);
+  color: var(--olive-ink);
+  text-align: right;
+}
+
+.edu-subcard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin-bottom: 8px;
+}
+
+.edu-subcard-top .olive-badge {
+  margin-bottom: 0;
+}
+
+.edu-grade-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  background: var(--navy);
+  color: #ffffff;
+  border: 1px solid var(--navy);
+  border-radius: 2px;
+  font: 700 10.5px/1.2 var(--mono);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.edu-grade-btn:hover {
+  background: var(--navy-hover);
+}
+
 .mobile-col-label {
   display: none;
   font: 700 18px/1.2 var(--serif);
@@ -1175,6 +1220,10 @@ h1, h2, h3 {
   max-width: min(560px, calc(100vw - 24px));
   width: 100%;
   overflow: visible;
+}
+
+.retro-dialog-wide {
+  max-width: min(640px, calc(100vw - 24px));
 }
 
 .retro-dialog::backdrop {

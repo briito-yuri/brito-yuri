@@ -76,6 +76,8 @@ window.PORTFOLIO_I18N = {
     techTrack: 'Em trilha',
     techIaName: 'IA',
     eduCols: ['Formação', 'Cursos'],
+    eduHint: 'Clique em Ver grade ↗ para abrir módulos →',
+    eduGradeBtn: 'Ver grade ↗',
     eduCards: [
       {
         badge: 'BACHARELADO · EM ANDAMENTO',
@@ -521,6 +523,166 @@ window.PORTFOLIO_I18N = {
         ],
       },
     },
+    eduModals: {
+      cesmac: {
+        bar: 'formação / sistemas de informação · cesmac',
+        title: 'Sistemas de Informação · Cesmac',
+        badge: 'BACHARELADO · 8 SEMESTRES',
+        summary:
+          'Bacharelado noturno no Centro Universitário CESMAC (Maceió/AL), cobrindo fundamentos de computação, desenvolvimento de software, bancos de dados, redes, IA e gestão de TI.',
+        stackLabel: 'Pilares da matriz curricular',
+        stack: ['Lógica & POO', 'Estruturas de Dados', 'SQL / BD', 'Eng. de Software', 'Redes, SO & IA'],
+        sectionHeading: 'Disciplinas e o que é estudado na faculdade',
+        modules: [
+          {
+            name: 'Lógica, Algoritmos & Lab. de Programação I e II',
+            tag: '1º–2º PER.',
+            desc: 'Lógica matemática, algoritmos, fundamentos de programação e construção de sistemas estruturados e orientados a objetos.',
+          },
+          {
+            name: 'Projeto de Banco de Dados & Estrutura de Dados',
+            tag: '2º–3º PER.',
+            desc: 'Modelagem entidade-relacionamento, normalização, consultas SQL, listas, pilhas, filas, árvores e eficiência de algoritmos.',
+          },
+          {
+            name: 'Programação Web I e II & Interação Humano-Computador',
+            tag: '3º–5º PER.',
+            desc: 'Desenvolvimento de aplicações web completas, usabilidade, acessibilidade e projeto de interfaces centradas no usuário.',
+          },
+          {
+            name: 'Arquitetura de Computadores, Redes & Sistemas Operacionais',
+            tag: '3º–5º PER.',
+            desc: 'Organização de hardware, processos e memória em sistemas operacionais, protocolos de rede e comunicação cliente-servidor.',
+          },
+          {
+            name: 'Engenharia de Software & Análise e Projeto de Sistemas',
+            tag: '4º–6º PER.',
+            desc: 'Levantamento de requisitos, arquitetura, modelagem UML, testes, metodologias ágeis e gestão do ciclo de vida do software.',
+          },
+          {
+            name: 'Ciência de Dados, IA, Segurança da Informação & TCC',
+            tag: '4º–8º PER.',
+            desc: 'Probabilidade/estatística, inteligência artificial, sistemas inteligentes, auditoria/segurança de sistemas e TCC aplicado.',
+          },
+        ],
+      },
+      javanauta: {
+        bar: 'cursos / javanauta academy · back-end java',
+        title: 'Javanauta Academy · Back-end Java',
+        badge: 'ONLINE · EM ANDAMENTO',
+        summary:
+          'Formação prática voltada ao mercado para construir APIs e microsserviços em Java — do núcleo da linguagem e bancos até Spring Boot, Front-end de consumo e entrega em Cloud.',
+        stackLabel: 'Stack e ferramentas da trilha',
+        stack: ['Java', 'Spring Boot', 'PostgreSQL', 'MongoDB', 'Docker', 'AWS', 'GitHub Actions'],
+        sectionHeading: 'Módulos do curso (Back-end, Bancos, Front-end & Cloud)',
+        modules: [
+          {
+            name: 'Java Core, POO & Recursos Modernos',
+            tag: 'BACK-END',
+            desc: 'Fundamentos, encapsulamento, herança, polimorfismo, tratamento de exceções, Lambdas, Streams API, Records, Regex e debug.',
+          },
+          {
+            name: 'Bancos de Dados: PostgreSQL & MongoDB',
+            tag: 'BANCOS DE DADOS',
+            desc: 'Modelagem relacional (SQL) e orientada a documentos (NoSQL), Spring Data JPA, Hibernate e persistência integrada ao domínio.',
+          },
+          {
+            name: 'Spring Boot, Microsserviços & Spring Security (JWT)',
+            tag: 'SPRING BOOT',
+            desc: 'Injeção de dependências, APIs RESTful, microsserviços, autenticação com JWT, testes no Postman e documentação Swagger/OpenAPI.',
+          },
+          {
+            name: 'Testes Automatizados & Qualidade Estática',
+            tag: 'QUALIDADE',
+            desc: 'Testes unitários e de integração com JUnit, cobertura de regras de negócio e inspeção contínua de qualidade com SonarQube.',
+          },
+          {
+            name: 'Front-end de Consumo & Padrão BFF',
+            tag: 'FRONT-END',
+            desc: 'Integração de APIs REST com clientes modernos (Angular / React) e arquitetura Backend-for-Frontend em projetos práticos.',
+          },
+          {
+            name: 'Docker, CI/CD (GitHub Actions) & Deploy em Nuvem',
+            tag: 'CLOUD & DEVOPS',
+            desc: 'Containerização com Docker, automação de build e entrega contínua no GitHub Actions e publicação de serviços na AWS.',
+          },
+        ],
+      },
+      masterd: {
+        bar: 'formação / master d · full stack',
+        title: 'Master D · Full Stack Web',
+        badge: 'FORMAÇÃO · 2024–25',
+        summary:
+          'Formação profissional Full Stack em módulos progressivos do Front-end ao Back-end, conectando interfaces responsivas, bancos de dados e APIs em projetos práticos.',
+        stackLabel: 'Tecnologias do plano de estudos',
+        stack: ['HTML5 & CSS3', 'JS / TypeScript', 'React / Angular', 'Node / PHP', 'MySQL & MongoDB'],
+        sectionHeading: 'Módulos estudados na formação',
+        modules: [
+          {
+            name: 'HTML5 Semântico, CSS3 & Bootstrap',
+            tag: 'FRONT-END BASE',
+            desc: 'Estruturação acessível de páginas, estilização com Flexbox e Grid, responsividade e componentes prontos para telas diversas.',
+          },
+          {
+            name: 'JavaScript (DOM, AJAX/JSON) & TypeScript',
+            tag: 'LINGUAGEM WEB',
+            desc: 'Manipulação dinâmica do DOM, eventos, requisições assíncronas com JSON e introdução à tipagem estática com TypeScript.',
+          },
+          {
+            name: 'Aplicações SPA com React / Angular',
+            tag: 'FRAMEWORKS',
+            desc: 'Criação de interfaces em componentes reutilizáveis, controle de estado e roteamento em Single Page Applications.',
+          },
+          {
+            name: 'Back-end (Node.js / PHP) & Bancos (MySQL / MongoDB)',
+            tag: 'BACK-END & DADOS',
+            desc: 'Processamento no servidor, rotas e autenticação integrados a bases relacionais SQL (MySQL) e não relacionais (MongoDB).',
+          },
+          {
+            name: 'APIs RESTful, Git & Projeto Integrador',
+            tag: 'ENTREGA FULL STACK',
+            desc: 'Consumo e construção de APIs REST, controle de versão em equipe com Git e entrega de uma aplicação completa de ponta a ponta.',
+          },
+        ],
+      },
+      devmedia: {
+        bar: 'cursos / devmedia · programação, html e css',
+        title: 'DevMedia · Programação, HTML e CSS',
+        badge: 'CERTIFICADO · 2025',
+        summary:
+          'Formação prática certificada focada nos pilares da Web: estruturação semântica em HTML5, estilização moderna em CSS3, responsividade Mobile-First e páginas reais.',
+        stackLabel: 'Conceitos e práticas certificadas',
+        stack: ['HTML5 Semântico', 'CSS3', 'Box Model', 'Flexbox', 'CSS Grid', 'Media Queries'],
+        sectionHeading: 'Módulos concluídos no curso',
+        modules: [
+          {
+            name: 'Fundamentos da Web & Ambiente VS Code',
+            tag: 'WEB & AMBIENTE',
+            desc: 'Funcionamento de navegador, cliente e servidor, configuração de editor e separação clara entre estrutura HTML e estilo CSS.',
+          },
+          {
+            name: 'HTML5 Semântico, Tabelas & Formulários',
+            tag: 'HTML5',
+            desc: 'Uso de tags semânticas (header, main, section, article, footer), listas, links, tabelas estruturadas e validação nativa.',
+          },
+          {
+            name: 'Seletores CSS, Tipografia & Box Model',
+            tag: 'CSS3 CORE',
+            desc: 'Hierarquia de seletores, paleta de cores, tipografia e domínio preciso de content, padding, border e margin.',
+          },
+          {
+            name: 'Layouts Modernos: Flexbox & CSS Grid',
+            tag: 'LAYOUTS',
+            desc: 'Alinhamento flexível em linhas e colunas com Flexbox e construção de grades bidimensionais simétricas com CSS Grid.',
+          },
+          {
+            name: 'Responsividade Mobile-First & Projeto Prático',
+            tag: 'RESPONSIVO',
+            desc: 'Unidades relativas (%, rem, vw), Media Queries para celular/tablet/desktop e criação de páginas versionadas no GitHub.',
+          },
+        ],
+      },
+    },
   },
 
   en: {
@@ -598,6 +760,8 @@ window.PORTFOLIO_I18N = {
     techTrack: 'In progress',
     techIaName: 'AI',
     eduCols: ['Education', 'Courses'],
+    eduHint: 'Click View syllabus ↗ to open modules →',
+    eduGradeBtn: 'View syllabus ↗',
     eduCards: [
       {
         badge: "BACHELOR'S · IN PROGRESS",
@@ -1043,6 +1207,166 @@ window.PORTFOLIO_I18N = {
         ],
       },
     },
+    eduModals: {
+      cesmac: {
+        bar: 'education / information systems · cesmac',
+        title: 'Information Systems · Cesmac',
+        badge: "BACHELOR'S · 8 SEMESTERS",
+        summary:
+          'Evening Bachelor’s degree at Centro Universitário CESMAC (Maceió, Brazil), covering computing foundations, software engineering, databases, networks, AI, and IT management.',
+        stackLabel: 'Curriculum pillars',
+        stack: ['Logic & OOP', 'Data Structures', 'SQL / DB', 'Software Eng.', 'Networks, OS & AI'],
+        sectionHeading: 'Subjects & what is studied in the degree',
+        modules: [
+          {
+            name: 'Logic, Algorithms & Programming Labs I & II',
+            tag: 'SEM. 1–2',
+            desc: 'Mathematical logic, algorithms, programming fundamentals, and building structured and object-oriented programs.',
+          },
+          {
+            name: 'Database Design & Data Structures',
+            tag: 'SEM. 2–3',
+            desc: 'Entity-relationship modeling, normalization, relational SQL queries, lists, stacks, queues, trees, and algorithm efficiency.',
+          },
+          {
+            name: 'Web Programming I & II & Human-Computer Interaction',
+            tag: 'SEM. 3–5',
+            desc: 'Full web application development, usability, accessibility, and user-centered interface design.',
+          },
+          {
+            name: 'Computer Architecture, Networks & Operating Systems',
+            tag: 'SEM. 3–5',
+            desc: 'Hardware organization, OS process and memory management, network protocols, and client-server communication.',
+          },
+          {
+            name: 'Software Engineering & Systems Analysis and Design',
+            tag: 'SEM. 4–6',
+            desc: 'Requirements gathering, architecture, UML modeling, testing, agile methodologies, and software lifecycle management.',
+          },
+          {
+            name: 'Data Science, AI, Information Security & Capstone (TCC)',
+            tag: 'SEM. 4–8',
+            desc: 'Probability and statistics, artificial intelligence, intelligent systems, security auditing, and applied final capstone project.',
+          },
+        ],
+      },
+      javanauta: {
+        bar: 'courses / javanauta academy · java back-end',
+        title: 'Javanauta Academy · Java Back-end',
+        badge: 'ONLINE · IN PROGRESS',
+        summary:
+          'Hands-on, industry-oriented training for building production Java APIs and microservices—from language core and databases to Spring Boot, front-end consumers, and cloud delivery.',
+        stackLabel: 'Track stack & tools',
+        stack: ['Java', 'Spring Boot', 'PostgreSQL', 'MongoDB', 'Docker', 'AWS', 'GitHub Actions'],
+        sectionHeading: 'Course modules (Back-end, Databases, Front-end & Cloud)',
+        modules: [
+          {
+            name: 'Java Core, OOP & Modern Features',
+            tag: 'BACK-END',
+            desc: 'Language fundamentals, encapsulation, inheritance, polymorphism, exception handling, Lambdas, Streams API, Records, Regex, and debugging.',
+          },
+          {
+            name: 'Databases: PostgreSQL & MongoDB',
+            tag: 'DATABASES',
+            desc: 'Relational (SQL) and document (NoSQL) data modeling, Spring Data JPA, Hibernate, and persistence integrated with domain logic.',
+          },
+          {
+            name: 'Spring Boot, Microservices & Spring Security (JWT)',
+            tag: 'SPRING BOOT',
+            desc: 'Dependency injection, RESTful APIs, microservices, JWT authentication, Postman testing, and Swagger/OpenAPI documentation.',
+          },
+          {
+            name: 'Automated Testing & Static Code Quality',
+            tag: 'QUALITY',
+            desc: 'Unit and integration testing with JUnit, business-rule test coverage, and continuous static code inspection with SonarQube.',
+          },
+          {
+            name: 'Front-end Consumption & BFF Pattern',
+            tag: 'FRONT-END',
+            desc: 'Connecting REST APIs to modern clients (Angular / React) and applying the Backend-for-Frontend pattern in portfolio projects.',
+          },
+          {
+            name: 'Docker, CI/CD (GitHub Actions) & Cloud Deploy',
+            tag: 'CLOUD & DEVOPS',
+            desc: 'Containerizing apps and databases with Docker, automated build/delivery pipelines in GitHub Actions, and cloud deployment on AWS.',
+          },
+        ],
+      },
+      masterd: {
+        bar: 'education / master d · full stack',
+        title: 'Master D · Full Stack Web',
+        badge: 'TRAINING · 2024–25',
+        summary:
+          'Structured Full Stack Web Development training progressing from Front-end to Back-end, connecting responsive UIs, databases, and APIs through hands-on projects.',
+        stackLabel: 'Curriculum technologies',
+        stack: ['HTML5 & CSS3', 'JS / TypeScript', 'React / Angular', 'Node / PHP', 'MySQL & MongoDB'],
+        sectionHeading: 'Modules covered in the program',
+        modules: [
+          {
+            name: 'Semantic HTML5, CSS3 & Bootstrap',
+            tag: 'FRONT-END CORE',
+            desc: 'Accessible page structure, styling with Flexbox and Grid, responsive layouts, and ready-to-use UI components across screens.',
+          },
+          {
+            name: 'JavaScript (DOM, AJAX/JSON) & TypeScript',
+            tag: 'WEB LANGUAGE',
+            desc: 'Dynamic DOM manipulation, event handling, asynchronous JSON requests, and an introduction to static typing with TypeScript.',
+          },
+          {
+            name: 'SPA Applications with React / Angular',
+            tag: 'FRAMEWORKS',
+            desc: 'Building component-driven interfaces, managing state, and routing inside Single Page Applications.',
+          },
+          {
+            name: 'Back-end (Node.js / PHP) & Databases (MySQL / MongoDB)',
+            tag: 'BACK-END & DATA',
+            desc: 'Server-side processing, routing, and authentication backed by relational SQL (MySQL) and NoSQL (MongoDB) databases.',
+          },
+          {
+            name: 'RESTful APIs, Git & Capstone Project',
+            tag: 'FULL STACK DELIVERY',
+            desc: 'Building and consuming REST APIs, team version control with Git, and delivering an end-to-end full-stack application.',
+          },
+        ],
+      },
+      devmedia: {
+        bar: 'courses / devmedia · programming, html & css',
+        title: 'DevMedia · Programming, HTML & CSS',
+        badge: 'CERTIFIED · 2025',
+        summary:
+          'Certified hands-on training focused on core web pillars: semantic HTML5 structure, modern CSS3 styling, Mobile-First responsiveness, and real-world pages.',
+        stackLabel: 'Certified concepts & practices',
+        stack: ['Semantic HTML5', 'CSS3', 'Box Model', 'Flexbox', 'CSS Grid', 'Media Queries'],
+        sectionHeading: 'Completed course modules',
+        modules: [
+          {
+            name: 'Web Fundamentals & VS Code Setup',
+            tag: 'WEB & SETUP',
+            desc: 'How browsers, clients, and servers interact, editor setup, and clean separation between HTML markup and CSS presentation.',
+          },
+          {
+            name: 'Semantic HTML5, Tables & Forms',
+            tag: 'HTML5',
+            desc: 'Semantic landmarks (header, main, section, article, footer), lists, links, structured tables, and native form validation.',
+          },
+          {
+            name: 'CSS Selectors, Typography & Box Model',
+            tag: 'CSS3 CORE',
+            desc: 'Selector specificity, color palettes, typography, and precise control over content, padding, border, and margin.',
+          },
+          {
+            name: 'Modern Layouts: Flexbox & CSS Grid',
+            tag: 'LAYOUTS',
+            desc: 'Flexible row/column alignment with Flexbox and symmetric two-dimensional page grids with CSS Grid.',
+          },
+          {
+            name: 'Mobile-First Responsiveness & Practice Project',
+            tag: 'RESPONSIVE',
+            desc: 'Relative units (%, rem, vw), Media Queries for phone/tablet/desktop, and versioned landing pages published to GitHub.',
+          },
+        ],
+      },
+    },
   },
 
   de: {
@@ -1120,6 +1444,8 @@ window.PORTFOLIO_I18N = {
     techTrack: 'In Arbeit',
     techIaName: 'KI',
     eduCols: ['Ausbildung', 'Kurse'],
+    eduHint: 'Auf Lehrplan ↗ klicken für Module →',
+    eduGradeBtn: 'Lehrplan ↗',
     eduCards: [
       {
         badge: 'BACHELOR · LAUFEND',
@@ -1561,6 +1887,166 @@ window.PORTFOLIO_I18N = {
             tag: 'LERNROUTINE',
             desc: 'Unterstützung beim Vergleich von Architekturansätzen, Grenzwertprüfungen, Tests und der Vertiefung im Back-end-Studium.',
             jumpId: 'formacao',
+          },
+        ],
+      },
+    },
+    eduModals: {
+      cesmac: {
+        bar: 'ausbildung / informationssysteme · cesmac',
+        title: 'Informationssysteme · Cesmac',
+        badge: 'BACHELOR · 8 SEMESTER',
+        summary:
+          'Abend-Bachelorstudium am Centro Universitário CESMAC (Maceió, Brasilien) mit Fokus auf Informatik-Grundlagen, Softwareentwicklung, Datenbanken, Netze, KI und IT-Management.',
+        stackLabel: 'Säulen des Studienplans',
+        stack: ['Logik & OOP', 'Datenstrukturen', 'SQL / DB', 'Software Eng.', 'Netze, BS & KI'],
+        sectionHeading: 'Fächer und Studieninhalte im Bachelor',
+        modules: [
+          {
+            name: 'Logik, Algorithmen & Programmierlabore I & II',
+            tag: '1.–2. SEM.',
+            desc: 'Mathematische Logik, Algorithmen, Programmiergrundlagen sowie Aufbau strukturierter und objektorientierter Programme.',
+          },
+          {
+            name: 'Datenbankentwurf & Datenstrukturen',
+            tag: '2.–3. SEM.',
+            desc: 'ER-Modellierung, Normalisierung, relationale SQL-Abfragen, Listen, Stacks, Queues, Bäume und Algorithmen-Effizienz.',
+          },
+          {
+            name: 'Webprogrammierung I & II & Mensch-Computer-Interaktion',
+            tag: '3.–5. SEM.',
+            desc: 'Entwicklung vollständiger Webanwendungen, Usability, Barrierefreiheit und nutzerzentriertes Oberflächendesign.',
+          },
+          {
+            name: 'Rechnerarchitektur, Computernetze & Betriebssysteme',
+            tag: '3.–5. SEM.',
+            desc: 'Hardware-Aufbau, Prozess- und Speicherverwaltung in Betriebssystemen, Netzprotokolle und Client-Server-Kommunikation.',
+          },
+          {
+            name: 'Software Engineering & Systemanalyse und -entwurf',
+            tag: '4.–6. SEM.',
+            desc: 'Anforderungsanalyse, Architektur, UML-Modellierung, Tests, agile Methoden und Software-Lebenszyklus.',
+          },
+          {
+            name: 'Data Science, KI, Informationssicherheit & Abschlussarbeit',
+            tag: '4.–8. SEM.',
+            desc: 'Statistik, künstliche Intelligenz, intelligente Systeme, Sicherheits-Audits und praxisorientierte Bachelorarbeit (TCC).',
+          },
+        ],
+      },
+      javanauta: {
+        bar: 'kurse / javanauta academy · java back-end',
+        title: 'Javanauta Academy · Java Back-end',
+        badge: 'ONLINE · IN ARBEIT',
+        summary:
+          'Praxisorientierte Ausbildung für produktionsreife Java-APIs und Microservices — vom Sprachkern und Datenbanken über Spring Boot bis Front-end-Anbindung und Cloud-Deployment.',
+        stackLabel: 'Stack & Werkzeuge des Lernpfads',
+        stack: ['Java', 'Spring Boot', 'PostgreSQL', 'MongoDB', 'Docker', 'AWS', 'GitHub Actions'],
+        sectionHeading: 'Kursmodule (Back-end, Datenbanken, Front-end & Cloud)',
+        modules: [
+          {
+            name: 'Java Core, OOP & Moderne Sprachfeatures',
+            tag: 'BACK-END',
+            desc: 'Grundlagen, Kapselung, Vererbung, Polymorphie, Ausnahmebehandlung, Lambdas, Streams API, Records, Regex und Debugging.',
+          },
+          {
+            name: 'Datenbanken: PostgreSQL & MongoDB',
+            tag: 'DATENBANKEN',
+            desc: 'Relationale (SQL) und dokumentenorientierte (NoSQL) Modellierung, Spring Data JPA, Hibernate und Domänen-Persistenz.',
+          },
+          {
+            name: 'Spring Boot, Microservices & Spring Security (JWT)',
+            tag: 'SPRING BOOT',
+            desc: 'Dependency Injection, REST-APIs, Microservices, JWT-Authentifizierung, Postman-Tests und Swagger/OpenAPI-Dokumentation.',
+          },
+          {
+            name: 'Automatisierte Tests & Code-Qualität',
+            tag: 'QUALITÄT',
+            desc: 'Unit- und Integrationstests mit JUnit, Absicherung von Geschäftsregeln und statische Codeanalyse mit SonarQube.',
+          },
+          {
+            name: 'Front-end-Anbindung & BFF-Muster',
+            tag: 'FRONT-END',
+            desc: 'Verbindung von REST-APIs mit modernen Clients (Angular / React) und Backend-for-Frontend-Architektur in Praxisprojekten.',
+          },
+          {
+            name: 'Docker, CI/CD (GitHub Actions) & Cloud-Deploy',
+            tag: 'CLOUD & DEVOPS',
+            desc: 'Containerisierung mit Docker, automatisierte Build-/Delivery-Pipelines in GitHub Actions und Cloud-Deployment auf AWS.',
+          },
+        ],
+      },
+      masterd: {
+        bar: 'ausbildung / master d · full stack',
+        title: 'Master D · Full Stack Web',
+        badge: 'AUSBILDUNG · 2024–25',
+        summary:
+          'Berufliche Full-Stack-Ausbildung in aufeinander aufbauenden Modulen vom Front-end zum Back-end mit responsiven Oberflächen, Datenbanken und APIs in Praxisprojekten.',
+        stackLabel: 'Technologien im Lehrplan',
+        stack: ['HTML5 & CSS3', 'JS / TypeScript', 'React / Angular', 'Node / PHP', 'MySQL & MongoDB'],
+        sectionHeading: 'Abgeschlossene Module der Ausbildung',
+        modules: [
+          {
+            name: 'Semantisches HTML5, CSS3 & Bootstrap',
+            tag: 'FRONT-END BASIS',
+            desc: 'Barrierefreie Seitenstruktur, Styling mit Flexbox und Grid, responsives Design und einsatzbereite UI-Komponenten.',
+          },
+          {
+            name: 'JavaScript (DOM, AJAX/JSON) & TypeScript',
+            tag: 'WEB-SPRACHE',
+            desc: 'Dynamische DOM-Manipulation, Events, asynchrone JSON-Abfragen und Einstieg in statische Typisierung mit TypeScript.',
+          },
+          {
+            name: 'SPA-Anwendungen mit React / Angular',
+            tag: 'FRAMEWORKS',
+            desc: 'Komponentenbasierte Oberflächen, Zustandsverwaltung und Routing in Single Page Applications.',
+          },
+          {
+            name: 'Back-end (Node.js / PHP) & Datenbanken (MySQL / MongoDB)',
+            tag: 'BACK-END & DATEN',
+            desc: 'Serverseitige Logik, Routen und Authentifizierung angebunden an relationale (MySQL) und NoSQL-Datenbanken (MongoDB).',
+          },
+          {
+            name: 'REST-APIs, Git & Abschlussprojekt',
+            tag: 'FULL-STACK-PRAXIS',
+            desc: 'Erstellung und Nutzung von REST-APIs, Team-Versionierung mit Git und Umsetzung einer durchgängigen Full-Stack-Anwendung.',
+          },
+        ],
+      },
+      devmedia: {
+        bar: 'kurse / devmedia · programmierung, html & css',
+        title: 'DevMedia · Programmierung, HTML & CSS',
+        badge: 'ZERTIFIZIERT · 2025',
+        summary:
+          'Zertifizierter Praxiskurs zu den Web-Grundpfeilern: semantische HTML5-Struktur, modernes CSS3-Styling, Mobile-First-Responsivität und reale Webseiten.',
+        stackLabel: 'Zertifizierte Konzepte & Praxis',
+        stack: ['Semantisches HTML5', 'CSS3', 'Box-Modell', 'Flexbox', 'CSS Grid', 'Media Queries'],
+        sectionHeading: 'Abgeschlossene Kursmodule',
+        modules: [
+          {
+            name: 'Web-Grundlagen & VS-Code-Umgebung',
+            tag: 'WEB & SETUP',
+            desc: 'Zusammenspiel von Browser, Client und Server, Einrichtung des Editors und klare Trennung von HTML-Struktur und CSS-Stil.',
+          },
+          {
+            name: 'Semantisches HTML5, Tabellen & Formulare',
+            tag: 'HTML5',
+            desc: 'Semantische Tags (header, main, section, article, footer), Listen, Links, strukturierte Tabellen und native Validierung.',
+          },
+          {
+            name: 'CSS-Selektoren, Typografie & Box-Modell',
+            tag: 'CSS3 KERN',
+            desc: 'Selektor-Hierarchie, Farbpaletten, Typografie sowie präzise Kontrolle von content, padding, border und margin.',
+          },
+          {
+            name: 'Moderne Layouts: Flexbox & CSS Grid',
+            tag: 'LAYOUTS',
+            desc: 'Flexible Ausrichtung in Zeilen und Spalten mit Flexbox sowie symmetrische zweidimensionale Raster mit CSS Grid.',
+          },
+          {
+            name: 'Mobile-First-Responsivität & Praxisprojekt',
+            tag: 'RESPONSIV',
+            desc: 'Relative Einheiten (%, rem, vw), Media Queries für Mobil/Tablet/Desktop und auf GitHub versionierte Landingpages.',
           },
         ],
       },

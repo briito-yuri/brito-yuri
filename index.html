@@ -12,9 +12,9 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=928">
-  <script src="i18n.js?v=928" defer></script>
-  <script src="app.js?v=928" defer></script>
+  <link rel="stylesheet" href="styles.css?v=929">
+  <script src="i18n.js?v=929" defer></script>
+  <script src="app.js?v=929" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -372,14 +372,20 @@
         <div class="card-body">
           <div class="edu-columns-head" aria-hidden="true">
             <h2 id="formacao-titulo">Formação</h2>
-            <h2>Cursos</h2>
+            <div class="edu-col-right-head">
+              <h2>Cursos</h2>
+              <span class="edu-hint">Clique em Ver grade ↗ para abrir módulos →</span>
+            </div>
           </div>
 
           <div class="edu-grid">
             <!-- Row 1 Left: Cesmac -->
-            <article class="edu-subcard">
+            <article class="edu-subcard" data-edu-card="cesmac">
               <span class="mobile-col-label">Formação</span>
-              <span class="olive-badge">BACHARELADO · EM ANDAMENTO</span>
+              <div class="edu-subcard-top">
+                <span class="olive-badge">BACHARELADO · EM ANDAMENTO</span>
+                <button type="button" class="edu-grade-btn tactile" data-edu="cesmac">Ver grade ↗</button>
+              </div>
               <h3>Sistemas de Informação · Cesmac</h3>
               <hr class="subcard-div">
               <ul class="topic-list">
@@ -399,9 +405,12 @@
             </article>
 
             <!-- Row 1 Right: Javanauta -->
-            <article class="edu-subcard">
+            <article class="edu-subcard" data-edu-card="javanauta">
               <span class="mobile-col-label">Cursos</span>
-              <span class="olive-badge">ONLINE · EM ANDAMENTO</span>
+              <div class="edu-subcard-top">
+                <span class="olive-badge">ONLINE · EM ANDAMENTO</span>
+                <button type="button" class="edu-grade-btn tactile" data-edu="javanauta">Ver grade ↗</button>
+              </div>
               <h3>Javanauta Academy · Back-end Java</h3>
               <hr class="subcard-div">
               <ul class="topic-list">
@@ -421,8 +430,11 @@
             </article>
 
             <!-- Row 2 Left: Master D -->
-            <article class="edu-subcard">
-              <span class="olive-badge">FORMAÇÃO · 2024–25</span>
+            <article class="edu-subcard" data-edu-card="masterd">
+              <div class="edu-subcard-top">
+                <span class="olive-badge">FORMAÇÃO · 2024–25</span>
+                <button type="button" class="edu-grade-btn tactile" data-edu="masterd">Ver grade ↗</button>
+              </div>
               <h3>Master D · Full Stack</h3>
               <hr class="subcard-div">
               <ul class="topic-list">
@@ -442,8 +454,11 @@
             </article>
 
             <!-- Row 2 Right: DevMedia -->
-            <article class="edu-subcard">
-              <span class="olive-badge">CERTIFICADO · 2025</span>
+            <article class="edu-subcard" data-edu-card="devmedia">
+              <div class="edu-subcard-top">
+                <span class="olive-badge">CERTIFICADO · 2025</span>
+                <button type="button" class="edu-grade-btn tactile" data-edu="devmedia">Ver grade ↗</button>
+              </div>
               <h3>DevMedia · Programação, HTML e CSS</h3>
               <hr class="subcard-div">
               <ul class="topic-list">
@@ -784,6 +799,37 @@
 
         <div class="modal-footer">
           <button type="button" class="btn-outline tactile" data-close-tech-modal>Fechar ×</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal Interativo de Formação & Cursos (Grades Completas · V9.28) -->
+  <dialog id="edu-modal" class="retro-dialog retro-dialog-wide" aria-labelledby="emodal-title">
+    <div class="modal-window">
+      <div class="card-bar modal-bar">
+        <span class="card-bar-title" id="emodal-bar-title">cursos / javanauta academy · back-end java</span>
+        <button type="button" class="modal-x" data-close-edu-modal aria-label="Fechar janela">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-header">
+          <h2 id="emodal-title">Javanauta Academy · Back-end Java</h2>
+          <span class="olive-badge" id="emodal-badge">ONLINE · EM ANDAMENTO</span>
+        </div>
+        <p class="modal-summary" id="emodal-summary"></p>
+
+        <div class="modal-tools-block" id="emodal-stack-wrap">
+          <h4 id="emodal-stack-label">Stack e ferramentas da trilha</h4>
+          <ul class="chip-row" id="emodal-stack"></ul>
+        </div>
+
+        <div class="modal-sand">
+          <h3 id="emodal-section-heading">Módulos do curso</h3>
+          <ul class="tech-project-list" id="emodal-modules"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-outline tactile" data-close-edu-modal>Fechar ×</button>
         </div>
       </div>
     </div>

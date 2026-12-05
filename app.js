@@ -17,6 +17,7 @@ function getDict() {
    ============================================================ */
 const trajDialog = document.getElementById('trajetoria-modal');
 const techDialog = document.getElementById('tech-modal');
+const eduDialog = document.getElementById('edu-modal');
 let lastFocusEl = null;
 
 function openDialogSafe(dlg) {
@@ -165,6 +166,64 @@ function openTechModal(key, triggerEl) {
   openDialogSafe(techDialog);
 }
 
+function openEduModal(key, triggerEl) {
+  const dict = getDict();
+  const data = dict && dict.eduModals && dict.eduModals[key];
+  if (!data || !eduDialog) return;
+  lastFocusEl = triggerEl || null;
+  eduDialog.dataset.activeKey = key;
+
+  document.getElementById('emodal-bar-title').textContent = data.bar;
+  document.getElementById('emodal-title').textContent = data.title;
+  document.getElementById('emodal-badge').textContent = data.badge;
+  document.getElementById('emodal-summary').textContent = data.summary;
+  document.getElementById('emodal-section-heading').textContent = data.sectionHeading;
+
+  const closeBtn = eduDialog.querySelector('.modal-footer button');
+  if (closeBtn) closeBtn.textContent = dict.btnClose;
+
+  const stackWrap = document.getElementById('emodal-stack-wrap');
+  const stackLabel = document.getElementById('emodal-stack-label');
+  const stackList = document.getElementById('emodal-stack');
+  if (data.stack && data.stack.length > 0) {
+    stackWrap.hidden = false;
+    stackLabel.textContent = data.stackLabel || dict.projectLabels.toolsHeading;
+    stackList.replaceChildren();
+    for (const s of data.stack) {
+      const li = document.createElement('li');
+      li.className = 'chip';
+      li.textContent = s;
+      stackList.append(li);
+    }
+  } else {
+    stackWrap.hidden = true;
+  }
+
+  const modList = document.getElementById('emodal-modules');
+  modList.replaceChildren();
+  for (const mod of data.modules) {
+    const li = document.createElement('li');
+    li.className = 'tech-project-item';
+
+    const head = document.createElement('div');
+    head.className = 'tech-project-head';
+    const strong = document.createElement('strong');
+    strong.textContent = mod.name;
+    const tag = document.createElement('span');
+    tag.className = 'tech-project-tag';
+    tag.textContent = mod.tag;
+    head.append(strong, tag);
+
+    const p = document.createElement('p');
+    p.textContent = mod.desc;
+
+    li.append(head, p);
+    modList.append(li);
+  }
+
+  openDialogSafe(eduDialog);
+}
+
 document.querySelectorAll('[data-modal]').forEach((btn) => {
   btn.addEventListener('click', () => openTrajectoryModal(btn.dataset.modal, btn));
 });
@@ -177,8 +236,14 @@ document.querySelectorAll('[data-tech]').forEach((btn) => {
 document.querySelectorAll('[data-close-tech-modal]').forEach((btn) => {
   btn.addEventListener('click', () => closeDialogSafe(techDialog));
 });
+document.querySelectorAll('[data-edu]').forEach((btn) => {
+  btn.addEventListener('click', () => openEduModal(btn.dataset.edu, btn));
+});
+document.querySelectorAll('[data-close-edu-modal]').forEach((btn) => {
+  btn.addEventListener('click', () => closeDialogSafe(eduDialog));
+});
 
-for (const dlg of [trajDialog, techDialog]) {
+for (const dlg of [trajDialog, techDialog, eduDialog]) {
   if (!dlg) continue;
   dlg.addEventListener('click', (event) => {
     if (event.target === dlg) closeDialogSafe(dlg);
@@ -399,6 +464,8 @@ function applyLanguage(lang, persist) {
   eduColHeads.forEach((h, i) => {
     if (d.eduCols[i]) h.textContent = d.eduCols[i];
   });
+  const eduHint = document.querySelector('.edu-hint');
+  if (eduHint && d.eduHint) eduHint.textContent = d.eduHint;
   const mobLabels = document.querySelectorAll('.mobile-col-label');
   mobLabels.forEach((el, i) => {
     if (d.eduCols[i]) el.textContent = d.eduCols[i];
@@ -408,6 +475,8 @@ function applyLanguage(lang, persist) {
     if (!data) return;
     const badge = card.querySelector('.olive-badge');
     if (badge) badge.textContent = data.badge;
+    const gbtn = card.querySelector('.edu-grade-btn');
+    if (gbtn && d.eduGradeBtn) gbtn.textContent = d.eduGradeBtn;
     const h3 = card.querySelector('h3');
     if (h3) h3.textContent = data.title;
     card.querySelectorAll('.topic-list li').forEach((li, j) => {
