@@ -25,9 +25,10 @@ window.PORTFOLIO_I18N = {
       sobre: 'sobre mim',
       tecnologias: 'tecnologias',
       formacao: 'formação, cursos e idiomas',
-      proj0: 'projetos / pátio portuário',
-      proj1: 'projetos / ilha para macOS',
-      proj2: 'projetos / dashboard aps rms',
+      proj0: 'projetos / fns system · repasses',
+      proj1: 'projetos / pátio portuário',
+      proj2: 'projetos / ilha para macOS',
+      proj3: 'projetos / dashboard aps rms',
       contato: 'contato',
     },
     nav: ['Sobre', 'Tecnologias', 'Formação', 'Projetos', 'Contato'],
@@ -137,6 +138,29 @@ window.PORTFOLIO_I18N = {
     },
     projects: [
       {
+        title: 'FNS System — Repasses do FNS',
+        about:
+          'Plataforma local em Java 17 + SQLite e front-end dedicado para coletar, reconciliar, consultar e comparar os repasses oficiais do Fundo Nacional de Saúde para os 102 municípios de Alagoas e o Fundo Estadual, consolidando 452.922 lançamentos em 552 competências (jan/2004 a dez/2026).',
+        why:
+          'Acompanhar séries históricas do FNS por município, portaria, ordem bancária ou modalidade exigia buscas manuais repetitivas no portal oficial e lidar com paginação instável e parcelas agrupadas. Construí o FNS System para manter uma base local íntegra, consultável offline e reconciliada centavo a centavo.',
+        info: [
+          [
+            'Base local reconciliada (452.922 lançamentos)',
+            'Coletor Java com agendamento grava Fundo a Fundo e Outros Pagamentos em SQLite (valores em centavos inteiros, transações por competência e checagem de integridade), reconciliando parcelas municipais, séries anuais do FNS, CGU e cadastro do IBGE.',
+          ],
+          [
+            'API REST com 15+ rotas e 27 testes automatizados',
+            'Entrega pesquisa paginada por mais de 18 filtros (período, município, bloco, componente, ação, portaria, processo, ordem bancária e busca textual), ranking municipal, comparação lado a lado (GET /api/comparacao), cobertura e exportação CSV.',
+          ],
+          [
+            'Painel interativo, mapa IBGE e dossiês PDF A4',
+            'Front-end desacoplado consome o contrato da API local com mapa oficial dos 102 municípios de Alagoas, gráficos comparativos, navegação direta de indicadores para lançamentos e geração de relatórios A4 em PDF em 1 clique.',
+          ],
+        ],
+        studies:
+          'Arquitetura back-end em Java 17 + Maven (SQLite JDBC, Jackson, Apache POI/CSV), persistência transacional, reconciliação financeira de dados públicos, contrato REST versionado, testes de integração com JUnit 5 e front-end dedicado.',
+      },
+      {
         title: 'PSC — Gestão de Pátio Portuário',
         about:
           'Sistema em Java para gerenciar cargas em pátio portuário, estiva de navios, embarques em lote, transbordos e histórico completo de movimentações, acessível via API web e terminal.',
@@ -209,7 +233,7 @@ window.PORTFOLIO_I18N = {
     contactTitle: 'Vamos conversar?',
     contactSub: 'Para falar sobre projetos, desenvolvimento back-end ou novas oportunidades:',
     emailLabel: 'E-mail ↗',
-    statusLeft: 'Pronto · 3 projetos publicados · Java · SQL · Git · HTML · CSS · IA',
+    statusLeft: 'Pronto · 4 projetos publicados · Java · SQL · Git · HTML · CSS · IA',
     statusRight: 'Quadros Web · Yuri Henrique',
     trajectoryModals: {
       acelera: {
@@ -329,9 +353,17 @@ window.PORTFOLIO_I18N = {
         summary:
           'Minha linguagem principal no back-end: foco em modelagem orientada a objetos, regras de negócio desacopladas da interface, APIs REST e contratos claros.',
         stackLabel: 'Recursos e ecossistema usados',
-        stack: ['Java / JDK', 'POO', 'HttpServer REST', 'OOXML', 'AES-GCM', 'Maven'],
+        stack: ['Java 17', 'Maven', 'JUnit 5', 'SQLite JDBC', 'HttpServer REST', 'AES-GCM'],
         listHeading: 'Projetos e aplicações onde uso Java',
         projects: [
+          {
+            name: 'FNS System — Repasses do FNS',
+            tag: 'DESTAQUE · MAIOR PROJETO',
+            desc: 'Plataforma em Java 17 + Maven + SQLite consolidando 452.922 lançamentos (2004–2026) com API REST de 15+ rotas, coletor agendado, reconciliação centavo a centavo e 27 testes JUnit 5.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Abrir no GitHub ↗',
+          },
           {
             name: 'PSC — Gestão de Pátio Portuário',
             tag: 'PROJETO PUBLICADO',
@@ -361,9 +393,17 @@ window.PORTFOLIO_I18N = {
         summary:
           'Modelagem relacional, consultas estruturadas e persistência de dados para sustentar regras de negócio confiáveis no back-end.',
         stackLabel: 'Bancos e fundamentos praticados',
-        stack: ['Modelagem Relacional', 'PostgreSQL', 'MySQL', 'Consultas & Joins', 'Integridade'],
+        stack: ['SQLite', 'PostgreSQL', 'MySQL', 'Modelagem Relacional', 'Consultas & Joins'],
         listHeading: 'Onde aplico SQL na prática',
         projects: [
+          {
+            name: 'FNS System — Base SQLite (452 mil registros)',
+            tag: 'PROJETO DESTAQUE',
+            desc: 'Persistência transacional em SQLite com valores em centavos, verificação de integridade (integrity_check), índices para 18+ filtros e reconciliação de 552 competências.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Abrir no GitHub ↗',
+          },
           {
             name: 'Acelera Hub — Persistência & Dados',
             tag: 'TRABALHO ATUAL',
@@ -394,6 +434,14 @@ window.PORTFOLIO_I18N = {
         stack: ['Git CLI', 'GitHub', 'Branches', 'Histórico Limpo', 'Documentação'],
         listHeading: 'Projetos versionados com Git',
         projects: [
+          {
+            name: 'FNS System — Repasses do FNS',
+            tag: 'DESTAQUE · BRANCHES',
+            desc: 'Projeto multi-frente organizado com branches dedicadas de back-end e front-end, contrato formal de API, documentação de QA e histórico auditável no GitHub.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Ver repositório ↗',
+          },
           {
             name: 'PSC — Gestão de Pátio Portuário',
             tag: 'REPOSITÓRIO GITHUB',
@@ -709,9 +757,10 @@ window.PORTFOLIO_I18N = {
       sobre: 'about me',
       tecnologias: 'technologies',
       formacao: 'education, courses & languages',
-      proj0: 'projects / port yard',
-      proj1: 'projects / macOS island',
-      proj2: 'projects / dashboard aps rms',
+      proj0: 'projects / fns system · health transfers',
+      proj1: 'projects / port yard',
+      proj2: 'projects / macOS island',
+      proj3: 'projects / dashboard aps rms',
       contato: 'contact',
     },
     nav: ['About', 'Technologies', 'Education', 'Projects', 'Contact'],
@@ -821,6 +870,29 @@ window.PORTFOLIO_I18N = {
     },
     projects: [
       {
+        title: 'FNS System — National Health Fund Transfers',
+        about:
+          'Local Java 17 + SQLite platform with a dedicated front-end to collect, reconcile, query, and compare official Brazilian National Health Fund (FNS) transfers across all 102 municipalities of Alagoas and the State Health Fund, consolidating 452,922 records across 552 periods (Jan 2004 – Dec 2026).',
+        why:
+          'Tracking historical FNS series by municipality, ordinance, bank order, or transfer type meant repeating manual queries on the official portal while dealing with unstable pagination and bundled installments. I built FNS System to keep an integrity-checked local database usable offline and reconciled down to the cent.',
+        info: [
+          [
+            'Reconciled local database (452,922 records)',
+            'Scheduled Java collector stores Fundo a Fundo and Other Payments in SQLite (integer-cent values, per-period transactions, and integrity checks), reconciling municipal installments, annual FNS files, CGU series, and IBGE registry.',
+          ],
+          [
+            'REST API with 15+ endpoints & 27 automated tests',
+            'Serves paginated search across 18+ filters (period, municipality, block, component, action, ordinance, process, bank order, and full-text search), municipal rankings, side-by-side comparison (GET /api/comparacao), coverage tracking, and CSV export.',
+          ],
+          [
+            'Interactive dashboard, IBGE map & A4 PDF dossiers',
+            'Decoupled front-end consumes the documented local API with an official 102-municipality Alagoas map, comparative charts, direct drill-down from indicators to records, and 1-click A4 PDF report generation.',
+          ],
+        ],
+        studies:
+          'Java 17 + Maven back-end architecture (SQLite JDBC, Jackson, Apache POI/CSV), transactional persistence, financial reconciliation of public datasets, documented REST contracts, JUnit 5 integration tests, and decoupled front-end engineering.',
+      },
+      {
         title: 'PSC — Port Yard Management',
         about:
           'Java system to manage port-yard cargo, vessel stowage, batch loading, transshipments, and full movement history via both a web API and CLI.',
@@ -893,7 +965,7 @@ window.PORTFOLIO_I18N = {
     contactTitle: "Let's talk?",
     contactSub: 'To talk about projects, back-end engineering, or new opportunities:',
     emailLabel: 'Email ↗',
-    statusLeft: 'Ready · 3 published projects · Java · SQL · Git · HTML · CSS · AI',
+    statusLeft: 'Ready · 4 published projects · Java · SQL · Git · HTML · CSS · AI',
     statusRight: 'Quadros Web · Yuri Henrique',
     trajectoryModals: {
       acelera: {
@@ -1013,9 +1085,17 @@ window.PORTFOLIO_I18N = {
         summary:
           'My primary back-end language: object-oriented modeling, domain rules cleanly decoupled from UI, REST APIs, and clear contracts.',
         stackLabel: 'Features & ecosystem used',
-        stack: ['Java / JDK', 'OOP', 'HttpServer REST', 'OOXML', 'AES-GCM', 'Maven'],
+        stack: ['Java 17', 'Maven', 'JUnit 5', 'SQLite JDBC', 'HttpServer REST', 'AES-GCM'],
         listHeading: 'Projects & places where I use Java',
         projects: [
+          {
+            name: 'FNS System — National Health Fund Transfers',
+            tag: 'FEATURED · LARGEST PROJECT',
+            desc: 'Java 17 + Maven + SQLite platform consolidating 452,922 records (2004–2026) with a 15+ route REST API, scheduled collector, cent-accurate reconciliation, and 27 JUnit 5 tests.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Open on GitHub ↗',
+          },
           {
             name: 'PSC — Port Yard Management',
             tag: 'PUBLISHED PROJECT',
@@ -1045,9 +1125,17 @@ window.PORTFOLIO_I18N = {
         summary:
           'Relational modeling, structured queries, and data persistence to back reliable business rules.',
         stackLabel: 'Databases & concepts practiced',
-        stack: ['Relational Modeling', 'PostgreSQL', 'MySQL', 'Queries & Joins', 'Data Integrity'],
+        stack: ['SQLite', 'PostgreSQL', 'MySQL', 'Relational Modeling', 'Queries & Joins'],
         listHeading: 'Where I apply SQL in practice',
         projects: [
+          {
+            name: 'FNS System — SQLite Database (452k records)',
+            tag: 'FEATURED PROJECT',
+            desc: 'Transactional SQLite storage with integer-cent amounts, integrity checks, indexed filtering across 18+ parameters, and reconciliation across 552 periods.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Open on GitHub ↗',
+          },
           {
             name: 'Acelera Hub — Persistence & Data',
             tag: 'CURRENT ROLE',
@@ -1078,6 +1166,14 @@ window.PORTFOLIO_I18N = {
         stack: ['Git CLI', 'GitHub', 'Branches', 'Clean History', 'Documentation'],
         listHeading: 'Projects versioned with Git',
         projects: [
+          {
+            name: 'FNS System — National Health Fund Transfers',
+            tag: 'FEATURED · BRANCHES',
+            desc: 'Multi-track project structured with dedicated back-end and front-end branches, a formal API contract, QA logs, and auditable commit history on GitHub.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'View repository ↗',
+          },
           {
             name: 'PSC — Port Yard Management',
             tag: 'GITHUB REPO',
@@ -1393,9 +1489,10 @@ window.PORTFOLIO_I18N = {
       sobre: 'über mich',
       tecnologias: 'technologien',
       formacao: 'ausbildung, kurse & sprachen',
-      proj0: 'projekte / hafenterminal',
-      proj1: 'projekte / macOS-insel',
-      proj2: 'projekte / dashboard aps rms',
+      proj0: 'projekte / fns system · gesundheitstransfers',
+      proj1: 'projekte / hafenterminal',
+      proj2: 'projekte / macOS-insel',
+      proj3: 'projekte / dashboard aps rms',
       contato: 'kontakt',
     },
     nav: ['Über mich', 'Technologien', 'Ausbildung', 'Projekte', 'Kontakt'],
@@ -1505,6 +1602,29 @@ window.PORTFOLIO_I18N = {
     },
     projects: [
       {
+        title: 'FNS System — Gesundheitsfonds-Transfers',
+        about:
+          'Lokale Java-17- und SQLite-Plattform mit eigenem Front-end zum Erfassen, Abgleichen, Abfragen und Vergleichen offizieller FNS-Zahlungen für alle 102 Gemeinden in Alagoas und den Landesfonds — 452.922 Buchungen über 552 Zeiträume (Jan. 2004 – Dez. 2026).',
+        why:
+          'Historische FNS-Daten nach Gemeinde, Verordnung, Zahlungsauftrag oder Transferart zu prüfen bedeutete manuelle Mehrfachabfragen im Portal mit instabiler Paginierung und gebündelten Teilbeträgen. Das FNS System hält eine lokal geprüfte, offline nutzbare und centgenau abgestimmte Datenbasis bereit.',
+        info: [
+          [
+            'Abgestimmte lokale Datenbank (452.922 Buchungen)',
+            'Zeitgesteuerter Java-Collector speichert Fundo-a-Fundo- und sonstige Zahlungen in SQLite (Cent-Werte, Transaktionen je Zeitraum, Integritätsprüfung) samt Abgleich mit FNS-Jahresdaten, CGU und IBGE.',
+          ],
+          [
+            'REST-API mit 15+ Routen & 27 automatisierten Tests',
+            'Liefert paginierte Suche über 18+ Filter (Zeitraum, Gemeinde, Block, Komponente, Maßnahme, Verordnung, Vorgang, Zahlungsauftrag, Volltext), Gemeinderanking, Direktvergleich (GET /api/comparacao), Abdeckung und CSV-Export.',
+          ],
+          [
+            'Interaktives Panel, IBGE-Karte & A4-PDF-Dossiers',
+            'Entkoppeltes Front-end nutzt den dokumentierten API-Vertrag mit offizieller 102-Gemeinden-Karte von Alagoas, Vergleichsdiagrammen, Drill-down von Kennzahlen auf Einzelbuchungen und 1-Klick-A4-PDF-Berichten.',
+          ],
+        ],
+        studies:
+          'Back-end-Architektur in Java 17 + Maven (SQLite JDBC, Jackson, Apache POI/CSV), transaktionale Persistenz, Datenabgleich öffentlicher Finanzen, dokumentierter REST-Vertrag, JUnit-5-Integrationstests und entkoppeltes Front-end.',
+      },
+      {
         title: 'PSC — Hafenterminal-Verwaltung',
         about:
           'Java-System zur Verwaltung von Hafenladungen, Schiffsstauung, Sammelverladungen, Umladungen und lückenloser Bewegungshistorie über Web-API und Terminal.',
@@ -1577,7 +1697,7 @@ window.PORTFOLIO_I18N = {
     contactTitle: 'Lass uns sprechen?',
     contactSub: 'Für Projekte, Back-end-Entwicklung oder neue Möglichkeiten:',
     emailLabel: 'E-Mail ↗',
-    statusLeft: 'Bereit · 3 veröffentlichte Projekte · Java · SQL · Git · HTML · CSS · KI',
+    statusLeft: 'Bereit · 4 veröffentlichte Projekte · Java · SQL · Git · HTML · CSS · KI',
     statusRight: 'Quadros Web · Yuri Henrique',
     trajectoryModals: {
       acelera: {
@@ -1697,9 +1817,17 @@ window.PORTFOLIO_I18N = {
         summary:
           'Meine Hauptsprache im Back-end: objektorientierte Modellierung, sauber entkoppelte Geschäftslogik, REST-APIs und klare Verträge.',
         stackLabel: 'Genutzte Funktionen & Ökosystem',
-        stack: ['Java / JDK', 'OOP', 'HttpServer REST', 'OOXML', 'AES-GCM', 'Maven'],
+        stack: ['Java 17', 'Maven', 'JUnit 5', 'SQLite JDBC', 'HttpServer REST', 'AES-GCM'],
         listHeading: 'Projekte & Einsätze mit Java',
         projects: [
+          {
+            name: 'FNS System — Gesundheitsfonds-Transfers',
+            tag: 'HIGHLIGHT · GRÖSSTES PROJEKT',
+            desc: 'Java-17-, Maven- & SQLite-Plattform mit 452.922 Buchungen (2004–2026), REST-API mit 15+ Routen, geplantem Collector, centgenauem Abgleich und 27 JUnit-5-Tests.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Auf GitHub öffnen ↗',
+          },
           {
             name: 'PSC — Hafenterminal-Verwaltung',
             tag: 'VERÖFFENTLICHT',
@@ -1729,9 +1857,17 @@ window.PORTFOLIO_I18N = {
         summary:
           'Relationale Datenmodellierung, strukturierte Abfragen und zuverlässige Persistenz für Geschäftslogik im Back-end.',
         stackLabel: 'Datenbanken & Grundlagen',
-        stack: ['Relationale Modellierung', 'PostgreSQL', 'MySQL', 'Abfragen & Joins', 'Datenintegrität'],
+        stack: ['SQLite', 'PostgreSQL', 'MySQL', 'Relationale Modellierung', 'Abfragen & Joins'],
         listHeading: 'Wo ich SQL praktisch einsetze',
         projects: [
+          {
+            name: 'FNS System — SQLite-Datenbank (452 Tsd. Sätze)',
+            tag: 'HIGHLIGHT-PROJEKT',
+            desc: 'Transaktionale SQLite-Persistenz mit Cent-Beträgen, Integritätsprüfung (integrity_check), indizierter Suche über 18+ Filter und Abgleich über 552 Zeiträume.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Auf GitHub öffnen ↗',
+          },
           {
             name: 'Acelera Hub — Persistenz & Daten',
             tag: 'AKTUELLE ROLLE',
@@ -1762,6 +1898,14 @@ window.PORTFOLIO_I18N = {
         stack: ['Git CLI', 'GitHub', 'Branches', 'Saubere Historie', 'Dokumentation'],
         listHeading: 'Mit Git versionierte Projekte',
         projects: [
+          {
+            name: 'FNS System — Gesundheitsfonds-Transfers',
+            tag: 'HIGHLIGHT · BRANCHES',
+            desc: 'Mehrspuriges Projekt mit eigenen Back-end- und Front-end-Branches, formalem API-Vertrag, QA-Protokollen und nachvollziehbarer Commit-Historie auf GitHub.',
+            jumpId: 'proj-fns-card',
+            href: 'https://github.com/briito-yuri/FNSSystem',
+            linkLabel: 'Repository ansehen ↗',
+          },
           {
             name: 'PSC — Hafenterminal-Verwaltung',
             tag: 'GITHUB-REPO',

@@ -369,9 +369,10 @@ function applyLanguage(lang, persist) {
   setBar('#sobre .card-bar-title', d.cards.sobre);
   setBar('#tecnologias .card-bar-title', d.cards.tecnologias);
   setBar('#formacao .card-bar-title', d.cards.formacao);
-  setBar('#proj-psc-card .card-bar-title', d.cards.proj0);
-  setBar('#proj-ilha-card .card-bar-title', d.cards.proj1);
-  setBar('#proj-painel-card .card-bar-title', d.cards.proj2);
+  setBar('#proj-fns-card .card-bar-title', d.cards.proj0);
+  setBar('#proj-psc-card .card-bar-title', d.cards.proj1);
+  setBar('#proj-ilha-card .card-bar-title', d.cards.proj2);
+  setBar('#proj-painel-card .card-bar-title', d.cards.proj3);
   setBar('#contato .card-bar-title', d.cards.contato);
 
   // Navigation
